@@ -8,7 +8,6 @@ services:
     rootDir: server
     buildCommand: npm ci && npm run corpus:metadata && npm run corpus:index
     startCommand: npm start
-    healthCheckPath: /api/health
     envVars:
       - key: NODE_VERSION
         value: "22"

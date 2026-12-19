@@ -21,7 +21,8 @@
     "real:matching": "tsx scripts/real-matching.ts",
     "real:offline": "tsx scripts/real-test.ts",
     "real:review": "tsx scripts/matching-review-sheet.ts",
-    "eval:heldout": "tsx --env-file-if-exists=../.env scripts/eval.ts --set heldout"
+    "eval:heldout": "tsx --env-file-if-exists=../.env scripts/eval.ts --set heldout",
+    "corpus:warm": "tsx scripts/warm.ts"
   },
   "dependencies": {
     "@iqidis/blackboard-mcp": "^0.2.4",

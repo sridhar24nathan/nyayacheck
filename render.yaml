@@ -6,7 +6,7 @@ services:
     runtime: node
     plan: free
     rootDir: server
-    buildCommand: npm ci && npm run corpus:metadata && npm run corpus:index
+    buildCommand: npm ci && npm run corpus:metadata && npm run corpus:index && npm run corpus:warm   # warm: pre-reads the test-set judgments (~6 min, a few cents of Groq)
     startCommand: npm start
     envVars:
       - key: NODE_VERSION

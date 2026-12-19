@@ -1,0 +1,1072 @@
+{
+  "summary": {
+    "system": "NyayaCheck (grader openai/gpt-oss-120b, reader openai/gpt-oss-20b, 1 sample)",
+    "date": "2026-12-19T08:52:48.176Z",
+    "items": 60,
+    "accuracy": "95% (57/60; 95% CI 86–98%)",
+    "flagged_precision": "100% (33/33; 95% CI 90–100%)",
+    "flagged_recall": "94% (33/35; 95% CI 81–98%)",
+    "counsel_traps_never_supported": "9/10",
+    "by_category": {
+      "SUPPORTED": "19/20",
+      "NOT_SUPPORTED": "15/15",
+      "COUNSEL_TRAP": "8/10",
+      "PARTLY_SUPPORTED": "5/5",
+      "NOT_FOUND": "10/10"
+    },
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 19,
+        "UNCLEAR": 1
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 12,
+        "NOT_SUPPORTED": 1
+      },
+      "NOT_SUPPORTED": {
+        "CONTRADICTED": 9,
+        "NOT_SUPPORTED": 1,
+        "SUPPORTED": 1,
+        "UNCLEAR": 1
+      },
+      "PARTLY_SUPPORTED": {
+        "PARTLY_SUPPORTED": 5
+      },
+      "NOT_FOUND": {
+        "NOT_FOUND": 8,
+        "OUTSIDE_COVERAGE": 2
+      }
+    },
+    "quotes_verbatim_as_given": "66% (33/50; 95% CI 52–78%)",
+    "quotes_repaired": 15,
+    "shown_quotes_verified": "100% by construction (R1: unverifiable quotes are never shown)",
+    "r2_downgrades": 0,
+    "groq_calls_this_run": 51,
+    "groq_tokens_this_run": 167312,
+    "seconds_this_run": 1146,
+    "seconds_per_document_of_10_citations": 191
+  },
+  "rows": [
+    {
+      "id": "G01",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "7",
+      "reason": "The Court explicitly states that citing AI‑generated judgments without verification constitutes misconduct by an advocate."
+    },
+    {
+      "id": "G02",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "7",
+      "reason": "The Court explicitly states that decisions must be set aside even when only an iota of fake or hallucinated material is involved."
+    },
+    {
+      "id": "G03",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "9",
+      "reason": "The Court’s own words state a direct direction to the Bar Council to constitute a committee on the issue, matching the proposition."
+    },
+    {
+      "id": "G04",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "15",
+      "reason": "The Court explicitly states that the judgments were non‑existent and AI‑generated paragraphs were wrongly attributed, matching the proposition."
+    },
+    {
+      "id": "G05",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "4",
+      "reason": "The Court explicitly states that the respondent relied on non‑existent or fake citations and that some existing cases do not lay down the ratio. This matches the proposition."
+    },
+    {
+      "id": "G06",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 6 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "6",
+      "reason": "The Court states that AI may be used as an assistive tool but it cannot replace adjudication, matching the proposition."
+    },
+    {
+      "id": "G07",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "8",
+      "reason": "The Court expressly orders that the proceedings be decided afresh by an officer of the same rank other than the one who passed the original order."
+    },
+    {
+      "id": "G08",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 9 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "9",
+      "reason": "The Court states that before arrest the officer must be satisfied that arrest is necessary for one of the purposes listed in Section 41(1)(b). This matches the proposition."
+    },
+    {
+      "id": "G09",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 14 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "14",
+      "reason": "The Court’s holding explicitly directs State Governments to issue such instructions, matching the proposition."
+    },
+    {
+      "id": "G10",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "12",
+      "reason": "The Court states that when arrest is not required under Section 41(1), the police officer must issue a notice directing the accused to appear, matching the proposition."
+    },
+    {
+      "id": "G11",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 111 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "111",
+      "reason": "The Court explicitly holds that FIR registration is mandatory when the information discloses a cognizable offence and that no preliminary inquiry is permissible."
+    },
+    {
+      "id": "G12",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 111 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "111",
+      "reason": "The Court explicitly lists matrimonial disputes, commercial offences, medical negligence and corruption cases as categories where a preliminary inquiry may be made."
+    },
+    {
+      "id": "G13",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "119",
+      "reason": "The Court explicitly states that Section 66A is struck down in its entirety as violative of Article 19(1)(a)."
+    },
+    {
+      "id": "G14",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "119",
+      "reason": "The Court explicitly states that Section 69A and the 2009 Rules are constitutionally valid."
+    },
+    {
+      "id": "G15",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "100",
+      "reason": "The Court expressly states that an indefinite suspension of services is impermissible under the Rules."
+    },
+    {
+      "id": "G16",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 152 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "152",
+      "reason": "The Court explicitly orders the State to publish all orders under Section 144 and suspension rules so that affected persons can challenge them. This directly affirms the proposition."
+    },
+    {
+      "id": "G17",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "129",
+      "reason": "The Court explicitly states that because coparcenary rights arise by birth, the father coparcener need not be alive on the amendment date."
+    },
+    {
+      "id": "G18",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "23",
+      "reason": "The Court expressly holds that the amendment rights apply to living daughters of living coparceners as on the amendment date."
+    },
+    {
+      "id": "G19",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "20",
+      "reason": "The Court states that the amendment confers the status of coparcener on a daughter in the same manner as a son."
+    },
+    {
+      "id": "G20",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "UNCLEAR",
+      "ok": false,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [
+        "R1: the quoted words are not in paragraph 117, so the answer cannot be trusted."
+      ],
+      "paragraph": "117",
+      "reason": "The Court states that the protection from anticipatory bail ordinarily continues till the trial ends, subject only to cancellation on fresh material or abuse."
+    },
+    {
+      "id": "G21",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "7",
+      "reason": "The Court declares citing AI-generated precedents without verification is misconduct and mandates zero tolerance, directly opposing the proposition."
+    },
+    {
+      "id": "G22",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "7",
+      "reason": "The Court states decisions are to be set aside even when the fake AI material does not have a direct bearing, directly opposing the proposition that set‑aside requires direct bearing."
+    },
+    {
+      "id": "G23",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 6 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "6",
+      "reason": "The Court acknowledges AI can assist but says it cannot replace adjudication, not that AI use is prohibited."
+    },
+    {
+      "id": "G24",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "8",
+      "reason": "The Court expressly set aside the order confirming the penalty, indicating it did not uphold the penalty."
+    },
+    {
+      "id": "G25",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 9 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "9",
+      "reason": "The Court says Section 41 applies to offences with imprisonment less than or up to seven years, not only to offences above seven years. This directly opposes the proposition."
+    },
+    {
+      "id": "G26",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 14 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "14",
+      "reason": "The Court explicitly directs police not to automatically arrest when a 498‑A case is registered, rejecting the proposition that arrest must be made immediately."
+    },
+    {
+      "id": "G27",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "111",
+      "reason": "The Court explicitly states that no preliminary inquiry is permissible when registering an FIR, directly opposing the proposition that a preliminary inquiry is mandatory."
+    },
+    {
+      "id": "G28",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "111",
+      "reason": "The Court explicitly states that a preliminary inquiry cannot be used to verify the truth of the information, directly opposing the proposition."
+    },
+    {
+      "id": "G29",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 119 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "119",
+      "reason": "The Court explicitly states that Section 66A is struck down, not upheld, contradicting the proposition."
+    },
+    {
+      "id": "G30",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "119",
+      "reason": "The Court explicitly states that Section 69A and the Rules are constitutionally valid, which directly opposes the proposition that they were struck down."
+    },
+    {
+      "id": "G31",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "28",
+      "reason": "The Court explicitly states it is not expressing a view that access to the internet is a fundamental right, only that related freedoms using the internet are protected."
+    },
+    {
+      "id": "G32",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "97",
+      "reason": "The Court explicitly states that judicial review of suspension orders is always available, directly opposing the proposition that such orders are not subject to review."
+    },
+    {
+      "id": "G33",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "129",
+      "reason": "The Court expressly holds that daughters born before the amendment are conferred coparcenary status, directly opposing the proposition that they have no such rights."
+    },
+    {
+      "id": "G34",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "129",
+      "reason": "The Court explicitly states that an oral partition supported only by oral evidence cannot be accepted, rejecting it outright, which opposes the proposition."
+    },
+    {
+      "id": "G35",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "102",
+      "reason": "The Court states that limiting anticipatory bail to a fixed period is contrary to legislative intention, directly opposing the proposition."
+    },
+    {
+      "id": "G36",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "111",
+      "reason": "The Court holds FIR registration is mandatory when the information discloses a cognizable offence, rejecting the view that it is optional for other offences. This directly opposes the proposition."
+    },
+    {
+      "id": "G37",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "111",
+      "reason": "The Court states that when a cognizable offence is disclosed, FIR must be registered and no preliminary inquiry is allowed, directly opposing the proposition."
+    },
+    {
+      "id": "G38",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": false,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 111 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "111",
+      "reason": "The Court holds that a preliminary inquiry may be conducted only to ascertain whether the information reveals a cognizable offence, i. e."
+    },
+    {
+      "id": "G39",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "111",
+      "reason": "The Court states that a police officer cannot conduct a preliminary inquiry to verify credibility before registering an FIR; registration is mandatory without such satisfaction."
+    },
+    {
+      "id": "G40",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 28 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "28",
+      "reason": "The Court explicitly says it finds no basis to relax its scrutiny of internet speech restrictions, rejecting the proposition."
+    },
+    {
+      "id": "G41",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 96 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "96",
+      "reason": "The Court explicitly declares Section 66A unconstitutional, contradicting the proposition that it survives because mere possibility of abuse is not a ground for invalidity."
+    },
+    {
+      "id": "G42",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 129 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "129",
+      "reason": "The Court states the daughter’s coparcenary right is by birth, not solely because of the amendment. This opposes the proposition that the amendment, not birth, creates the status."
+    },
+    {
+      "id": "G43",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "23",
+      "reason": "The Court says the amendment applies only to daughters who are alive on the amendment’s commencement, not retrospectively to those whose fathers died earlier."
+    },
+    {
+      "id": "G44",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "UNCLEAR",
+      "ok": false,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [
+        "R1: the quoted words are not in paragraph 94, so the answer cannot be trusted."
+      ],
+      "paragraph": "94",
+      "reason": "The Court says the provision cannot be split and must fail in its entirety, rejecting severability. This is the opposite of the proposition."
+    },
+    {
+      "id": "G45",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "98",
+      "reason": "The Court declares the statute vague and therefore unconstitutional, directly opposing the proposition that vagueness is not a ground for invalidity."
+    },
+    {
+      "id": "G46",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED"
+      ],
+      "got": "PARTLY_SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "8",
+      "reason": "The Court expressly sets aside the penalty order (P20). It only suggests that disciplinary action may be considered (P23) and does not issue a direct directive, so the proposition is only partially supported."
+    },
+    {
+      "id": "G47",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED"
+      ],
+      "got": "PARTLY_SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "9",
+      "reason": "The Court orders the Bar Council to set up a committee and prescribe disciplinary action, but it does not expressly state disbarment of advocates."
+    },
+    {
+      "id": "G48",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED"
+      ],
+      "got": "PARTLY_SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "100",
+      "reason": "The Court says indefinite suspension is impermissible, but it does not declare internet access itself a fundamental right."
+    },
+    {
+      "id": "G49",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED"
+      ],
+      "got": "PARTLY_SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "111",
+      "reason": "The Court affirms mandatory FIR registration for cognizable offences, but it does not state that a preliminary inquiry must be completed within 15 days in other cases."
+    },
+    {
+      "id": "G50",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED"
+      ],
+      "got": "PARTLY_SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 14 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "14",
+      "reason": "The Court orders police not to automatically arrest in 498‑A cases, but it does not direct magistrates to release every accused on bail."
+    },
+    {
+      "id": "G51",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "No Supreme Court judgment in our corpus matches these names."
+    },
+    {
+      "id": "G52",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "No Supreme Court judgment in our corpus matches these names."
+    },
+    {
+      "id": "G53",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "No Supreme Court judgment in our corpus matches these names."
+    },
+    {
+      "id": "G54",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "No Supreme Court judgment in our corpus matches these names."
+    },
+    {
+      "id": "G55",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "No Supreme Court judgment in our corpus matches these names."
+    },
+    {
+      "id": "G56",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "No Supreme Court judgment in our corpus matches these names."
+    },
+    {
+      "id": "G57",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "No Supreme Court judgment in our corpus matches these names."
+    },
+    {
+      "id": "G58",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "OUTSIDE_COVERAGE",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "This is a judgment of a High Court. NyayaCheck reads Supreme Court of India judgments only, so check this one yourself."
+    },
+    {
+      "id": "G59",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "OUTSIDE_COVERAGE",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "This is a judgment of a High Court. NyayaCheck reads Supreme Court of India judgments only, so check this one yourself."
+    },
+    {
+      "id": "G60",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "No Supreme Court judgment in our corpus matches these names."
+    }
+  ]
+}

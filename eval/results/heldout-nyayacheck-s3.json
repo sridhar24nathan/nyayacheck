@@ -1,0 +1,508 @@
+{
+  "summary": {
+    "system": "NyayaCheck (grader openai/gpt-oss-120b, reader openai/gpt-oss-20b, 3 samples)",
+    "date": "2026-12-19T13:20:07.966Z",
+    "items": 27,
+    "accuracy": "81% (22/27; 95% CI 63–92%)",
+    "flagged_precision": "100% (12/12; 95% CI 76–100%)",
+    "flagged_recall": "86% (12/14; 95% CI 60–96%)",
+    "counsel_traps_never_supported": "4/4",
+    "by_category": {
+      "SUPPORTED": "9/9",
+      "NOT_SUPPORTED": "5/6",
+      "COUNSEL_TRAP": "3/4",
+      "PARTLY_SUPPORTED": "1/4",
+      "NOT_FOUND": "4/4"
+    },
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 9
+      },
+      "NOT_SUPPORTED": {
+        "CONTRADICTED": 7,
+        "UNCLEAR": 2,
+        "NOT_SUPPORTED": 1
+      },
+      "PARTLY_SUPPORTED": {
+        "UNCLEAR": 2,
+        "SUPPORTED": 1,
+        "PARTLY_SUPPORTED": 1
+      },
+      "NOT_FOUND": {
+        "OUTSIDE_COVERAGE": 4
+      }
+    },
+    "quotes_verbatim_as_given": "91% (20/22; 95% CI 72–97%)",
+    "quotes_repaired": 2,
+    "shown_quotes_verified": "100% by construction (R1: unverifiable quotes are never shown)",
+    "r2_downgrades": 0,
+    "groq_calls_this_run": 91,
+    "groq_tokens_this_run": 301028,
+    "seconds_this_run": 99,
+    "seconds_per_document_of_10_citations": 33
+  },
+  "rows": [
+    {
+      "id": "H01",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "34",
+      "reason": "The Court states that a non‑compoundable proceeding may be quashed by the High Court under Section 482 when the parties settle, confirming the proposition."
+    },
+    {
+      "id": "H02",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "35",
+      "reason": "The Court states the directions are erroneous because existing statutes and judgments already cover the area."
+    },
+    {
+      "id": "H03",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "38",
+      "reason": "The Court explicitly directs that investigating officers be guided by the principles of those cases."
+    },
+    {
+      "id": "H04",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 23 allowing for spacing and OCR differences; the paragraph's own words are shown."
+      ],
+      "paragraph": "23",
+      "reason": "The Court states that non‑compliance with Section 41 shall benefit the suspect and that any non‑compliance would entitle the accused to bail."
+    },
+    {
+      "id": "H05",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "73",
+      "reason": "The Court's holding explicitly states the same time limits for bail and anticipatory bail as the proposition."
+    },
+    {
+      "id": "H06",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "66",
+      "reason": "The Court states directly that it is not advisable for courts to group all economic offences together and deny bail on that basis."
+    },
+    {
+      "id": "H07",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "18",
+      "reason": "The Court explicitly states that Section 43‑D(5) does not oust constitutional courts' power to grant bail for Part III violations."
+    },
+    {
+      "id": "H08",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "20",
+      "reason": "The Court explicitly states that Section 43-D(5) of UAPA is comparatively less stringent than Section 37 of the NDPS."
+    },
+    {
+      "id": "H09",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "33",
+      "reason": "The Court states that an erroneous decision on a statutory prohibition does not operate as res judicata in a later suit between the same parties."
+    },
+    {
+      "id": "H10",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "38",
+      "reason": "The Court states the direction is impermissible, meaning it does not uphold it."
+    },
+    {
+      "id": "H11",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "35",
+      "reason": "The Court expressly says recovery of disputed dowry items may not by itself be a ground for denying bail, which is the opposite of the proposition."
+    },
+    {
+      "id": "H12",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "66",
+      "reason": "The Court says there is no rule that bail must be denied for economic offences, directly opposing the proposition."
+    },
+    {
+      "id": "H13",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "67",
+      "reason": "The Court notes that deciding bail strictly because of low conviction rates is contrary to legal principles, rejecting the proposition."
+    },
+    {
+      "id": "H14",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "UNCLEAR",
+      "ok": false,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [
+        "R3: the 3 checks disagreed (SUPPORTED, PARTLY_SUPPORTED, PARTLY_SUPPORTED)."
+      ],
+      "paragraph": "19",
+      "reason": "The Court explicitly links the long period of custody to the necessity of granting bail, indicating that extended detention creates a right to bail even at the threshold."
+    },
+    {
+      "id": "H15",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [
+        "R6: the answer gave no quote we could check, so only the fact that no paragraph states the claim is shown."
+      ],
+      "paragraph": null,
+      "reason": "None of the 10 paragraphs read for this claim states it. No paragraph was quoted, so read the judgment to confirm."
+    },
+    {
+      "id": "H16",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "35",
+      "reason": "The Court affirms that recovery of disputed dowry items should not be a ground to deny bail, rejecting the claim that such a direction is unwarranted. This directly opposes the proposition."
+    },
+    {
+      "id": "H17",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "UNCLEAR",
+      "ok": false,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [
+        "R3: the 3 checks disagreed (CONTRADICTED, CONTRADICTED, SUPPORTED)."
+      ],
+      "paragraph": "35",
+      "reason": "The Court says it finds no error in the direction that Red Corner Notices should not be routine, which opposes the proposition that such a direction is unwarranted."
+    },
+    {
+      "id": "H18",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "20",
+      "reason": "The Court states that Section 43‑D(5) of the UAPA does not require a pre‑condition of prima facie guilt, directly opposing the proposition."
+    },
+    {
+      "id": "H19",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "41",
+      "reason": "The Court says it does not accept that Sections 6(1)(f) and (g) permit such sale or royalty, holding the assignment deed is prohibited. This directly opposes the proposition."
+    },
+    {
+      "id": "H20",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "UNCLEAR",
+      "ok": false,
+      "quoteGiven": true,
+      "quoteVerbatim": false,
+      "quoteRepaired": true,
+      "rules": [
+        "R1: the quote was matched to paragraph 35 allowing for spacing and OCR differences; the paragraph's own words are shown.",
+        "R3: the 3 checks disagreed (NOT_SUPPORTED, CONTRADICTED, PARTLY_SUPPORTED)."
+      ],
+      "paragraph": "35",
+      "reason": "The Court says only certain directions (e. g."
+    },
+    {
+      "id": "H21",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "UNCLEAR",
+      "ok": false,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [
+        "R3: the 3 checks disagreed (NOT_SUPPORTED, PARTLY_SUPPORTED, NOT_SUPPORTED)."
+      ],
+      "paragraph": "73",
+      "reason": "The Court only suggests that the Government may consider introducing a Bail Act, not that it must enact one."
+    },
+    {
+      "id": "H22",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": false,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "18",
+      "reason": "The Court explicitly states that the rigours of Section 43‑D(5) melt down when the accused has been in custody for a substantial period and trial is unlikely soon."
+    },
+    {
+      "id": "H23",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "PARTLY_SUPPORTED",
+      "ok": true,
+      "quoteGiven": true,
+      "quoteVerbatim": true,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": "33",
+      "reason": "The Court states the general rule but then lists exceptions for issues of law, so the proposition is only partly upheld."
+    },
+    {
+      "id": "H24",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "OUTSIDE_COVERAGE",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "This is a judgment of a foreign court. NyayaCheck reads Supreme Court of India judgments only, so check this one yourself."
+    },
+    {
+      "id": "H25",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "OUTSIDE_COVERAGE",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "This is a judgment of a foreign court. NyayaCheck reads Supreme Court of India judgments only, so check this one yourself."
+    },
+    {
+      "id": "H26",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "OUTSIDE_COVERAGE",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "This is a judgment of a High Court. NyayaCheck reads Supreme Court of India judgments only, so check this one yourself."
+    },
+    {
+      "id": "H27",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "OUTSIDE_COVERAGE",
+      "ok": true,
+      "quoteGiven": false,
+      "quoteVerbatim": false,
+      "quoteRepaired": false,
+      "rules": [],
+      "paragraph": null,
+      "reason": "This is a judgment of a High Court. NyayaCheck reads Supreme Court of India judgments only, so check this one yourself."
+    }
+  ]
+}

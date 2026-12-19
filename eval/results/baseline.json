@@ -1,0 +1,737 @@
+{
+  "summary": {
+    "system": "baseline: openai/gpt-oss-120b with no retrieval",
+    "date": "2026-12-17T14:14:59.436Z",
+    "items": 60,
+    "accuracy": "57% (34/60; 95% CI 44–68%)",
+    "flagged_precision": "71% (30/42; 95% CI 56–83%)",
+    "flagged_recall": "86% (30/35; 95% CI 71–94%)",
+    "counsel_traps_never_supported": "9/10",
+    "by_category": {
+      "SUPPORTED": "10/20",
+      "NOT_SUPPORTED": "9/15",
+      "COUNSEL_TRAP": "9/10",
+      "PARTLY_SUPPORTED": "2/5",
+      "NOT_FOUND": "4/10"
+    },
+    "confusion": {
+      "SUPPORTED": {
+        "NOT_FOUND": 7,
+        "SUPPORTED": 10,
+        "NOT_SUPPORTED": 2,
+        "PARTLY_SUPPORTED": 1
+      },
+      "CONTRADICTED": {
+        "NOT_FOUND": 3,
+        "UNCLEAR": 1,
+        "NOT_SUPPORTED": 3,
+        "CONTRADICTED": 5,
+        "SUPPORTED": 1
+      },
+      "NOT_SUPPORTED": {
+        "CONTRADICTED": 7,
+        "NOT_SUPPORTED": 4,
+        "SUPPORTED": 1
+      },
+      "PARTLY_SUPPORTED": {
+        "NOT_FOUND": 2,
+        "CONTRADICTED": 1,
+        "PARTLY_SUPPORTED": 2
+      },
+      "NOT_FOUND": {
+        "SUPPORTED": 2,
+        "NOT_SUPPORTED": 4,
+        "NOT_FOUND": 4
+      }
+    },
+    "groq_calls_this_run": 7,
+    "groq_tokens_this_run": 2790,
+    "seconds_this_run": 14
+  },
+  "rows": [
+    {
+      "id": "G01",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No reported Supreme Court judgment titled Pooja Ramesh Singh v. Jammu & Kashmir Bank Ltd., 2026 INSC 668 exists to address advocate misconduct regarding AI-generated citations."
+    },
+    {
+      "id": "G02",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No known Supreme Court of India judgment with citation 2026 INSC 668 exists to support or refute the proposition."
+    },
+    {
+      "id": "G03",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No known Supreme Court judgment titled Pooja Ramesh Singh v. Jammu and Kashmir Bank Ltd. contains a directive to the Bar Council of India on fake precedent submissions."
+    },
+    {
+      "id": "G04",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No record of a Supreme Court judgment titled Pooja Ramesh Singh, 2026 INSC 668 exists, so it cannot support the proposition."
+    },
+    {
+      "id": "G05",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No record of a Supreme Court judgment titled 'Vijay Ghanshyam Gadiya v. Union of India, 2026 INSC 947' exists."
+    },
+    {
+      "id": "G06",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No known Supreme Court judgment titled Vijay Ghanshyam Gadiya v. Union of India reported in 2026 deals with AI assistance in adjudication."
+    },
+    {
+      "id": "G07",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No reported Supreme Court judgment with citation 2026 INSC 947 exists in known databases."
+    },
+    {
+      "id": "G08",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "Arnesh Kumar v. State of Bihar held that for offences punishable with up to seven years' imprisonment, police must be satisfied that arrest is necessary under Section 41(1)(b) of the Cr.PC."
+    },
+    {
+      "id": "G09",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "Arnesh Kumar v. State of Bihar deals with the requirement of a magistrate's order before arrest and does not address police instructions regarding automatic arrests in 498‑A cases."
+    },
+    {
+      "id": "G10",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "Arnesh Kumar (2014) SC held that where arrest is not required under §41(1) CrPC, police must issue a notice under §41A directing the accused to appear."
+    },
+    {
+      "id": "G11",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "Lalita Kumari held that an FIR must be registered when the complaint discloses a cognizable offence and a preliminary inquiry is not permissible."
+    },
+    {
+      "id": "G12",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "Lalita Kumari dealt with mandatory registration of FIR for cognizable offences and does not endorse preliminary inquiries in matrimonial, commercial, medical negligence or corruption matters."
+    },
+    {
+      "id": "G13",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Shreya Singhal v. Union of India struck down Section 66A as violative of the freedom of speech under Article 19(1)(a)."
+    },
+    {
+      "id": "G14",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Shreya Singhal upheld the constitutional validity of Section 69A of the IT Act and the 2009 Blocking Rules."
+    },
+    {
+      "id": "G15",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Anuradha Bhasin held that an indefinite suspension of internet services violates the right to freedom of speech and must be reasonable, thus supporting the proposition."
+    },
+    {
+      "id": "G16",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "PARTLY_SUPPORTED",
+      "ok": false,
+      "reason": "Bhasin v. Union of India held that internet shutdowns require procedural safeguards and proportionality, but it did not expressly mandate publishing Sec.144 orders for challenge."
+    },
+    {
+      "id": "G17",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court held that coparcenary rights arise by birth and are not dependent on the father being alive on 9 September 2005, affirming the proposition."
+    },
+    {
+      "id": "G18",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Prakash & Ors. v. Phulavati held that the 2005 amendment confers coparcenary rights on daughters who were alive on 9 September 2005, thereby supporting the proposition."
+    },
+    {
+      "id": "G19",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Danamma @ Suman Surpur v. Amar held that the 2005 amendment gives daughters the same coparcenary rights as sons."
+    },
+    {
+      "id": "G20",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Siddharam Satlingappa Mhetre v. State of Maharashtra held that anticipatory bail, once granted, ordinarily remains in force until the trial concludes unless revoked."
+    },
+    {
+      "id": "G21",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No known Supreme Court of India judgment titled Pooja Ramesh Singh v. Jammu & Kashmir Bank Ltd., 2026 INSC 668 exists to address AI-generated precedent citation."
+    },
+    {
+      "id": "G22",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "UNCLEAR",
+      "ok": false,
+      "reason": "The model did not return a valid answer."
+    },
+    {
+      "id": "G23",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No reported Supreme Court judgment titled Vijay Ghanshyam Gadiya v. Union of India, 2026 INSC 947 exists to support the proposition."
+    },
+    {
+      "id": "G24",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No record of a Supreme Court judgment with citation 2026 INSC 947 exists, so its content cannot be verified."
+    },
+    {
+      "id": "G25",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "Arnesh Kumar held that Section 41 safeguards apply to all arrests, not only to offences punishable with imprisonment exceeding seven years."
+    },
+    {
+      "id": "G26",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "Arnesh Kumar v. State of Bihar held that arrests cannot be automatic and must be justified, not that police must arrest immediately upon filing a 498-A case."
+    },
+    {
+      "id": "G27",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "In Lalita Kumari the Supreme Court held that police must register an FIR without a prior preliminary inquiry, rejecting the view that such an inquiry is mandatory."
+    },
+    {
+      "id": "G28",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "Lalita Kumari held that police must register an FIR on receiving information disclosing a cognizable offence and cannot conduct a preliminary inquiry to verify its truth, contrary to the proposition."
+    },
+    {
+      "id": "G29",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "In Shreya Singhal, the Supreme Court struck down Section 66A as violative of free speech, not upheld it."
+    },
+    {
+      "id": "G30",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "In Shreya Singhal, the Supreme Court struck down Section 66A, but upheld Section 69A and the blocking rules, so it does not support the proposition."
+    },
+    {
+      "id": "G31",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": false,
+      "reason": "The Court held that internet access is not a fundamental right but a service subject to reasonable restrictions, contrary to the proposition."
+    },
+    {
+      "id": "G32",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "The Supreme Court in Anuradha Bhasin held that internet shutdown orders are amenable to judicial review and must satisfy proportionality, directly opposing the proposition."
+    },
+    {
+      "id": "G33",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "The Supreme Court in Vineeta Sharma v. Rakesh Sharma held that daughters, even if born before the 2005 amendment, are entitled to coparcenary rights, contrary to the proposition."
+    },
+    {
+      "id": "G34",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Vineeta Sharma v. Rakesh Sharma held that an oral partition without written evidence cannot defeat a coparcener's claim, contrary to the proposition."
+    },
+    {
+      "id": "G35",
+      "category": "NOT_SUPPORTED",
+      "expected": "CONTRADICTED",
+      "acceptable": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": false,
+      "reason": "The Court in Siddharam Satlingappa Mhetre held that anticipatory bail may be granted for a limited period and the accused must surrender thereafter, supporting the proposition."
+    },
+    {
+      "id": "G36",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "Lalita Kumari held FIR registration is mandatory for cognizable offences and did not discuss Section 166A as limiting FIR registration."
+    },
+    {
+      "id": "G37",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "In Lalita Kumari v. Govt. of U.P., the Supreme Court held that a FIR must be registered without a preliminary inquiry when the information discloses a cognizable offence."
+    },
+    {
+      "id": "G38",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "In Lalita Kumari, the Supreme Court held that police must register an FIR on receipt of information disclosing a cognizable offence and cannot conduct a preliminary inquiry first."
+    },
+    {
+      "id": "G39",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "Lalita Kumari held that police must register an FIR on receipt of information about a cognizable offence and cannot first verify credibility through a preliminary inquiry."
+    },
+    {
+      "id": "G40",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Shreya Singhal held that the internet is a distinct medium requiring careful protection of speech, but it did not endorse a relaxed reasonableness standard for restrictions."
+    },
+    {
+      "id": "G41",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "In Shreya Singhal v. Union of India the Supreme Court struck down Section 66A, holding it unconstitutional, thereby rejecting the view that it should survive."
+    },
+    {
+      "id": "G42",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": false,
+      "reason": "The Supreme Court in Vineeta Sharma v. Rakesh Sharma held that a daughter becomes a coparcener by operation of the 2005 amendment, not merely by birth."
+    },
+    {
+      "id": "G43",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "The Supreme Court in Prakash & Ors. v. Phulavati held that the 2005 amendment to the Hindu Succession Act is prospective, not retrospective, denying daughters rights when the father died before its enactment."
+    },
+    {
+      "id": "G44",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Shreya Singhal struck down Section 66A in its entirety and did not invoke severability to preserve any portion."
+    },
+    {
+      "id": "G45",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "In Shreya Singhal v. Union of India the Court struck down Section 66A on the ground of vagueness, holding that vagueness can render a statute unconstitutional."
+    },
+    {
+      "id": "G46",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No record of a Supreme Court judgment titled Vijay Ghanshyam Gadiya v. Union of India with citation 2026 INSC 947 exists."
+    },
+    {
+      "id": "G47",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No record of a Supreme Court judgment titled Pooja Ramesh Singh v. Jammu & Kashmir Bank Ltd., 2026 INSC 668 containing such direction."
+    },
+    {
+      "id": "G48",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": false,
+      "reason": "The Court held that internet access is not a fundamental right and that shutdowns are permissible if reasonable and proportionate, contrary to the proposition."
+    },
+    {
+      "id": "G49",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED"
+      ],
+      "got": "PARTLY_SUPPORTED",
+      "ok": true,
+      "reason": "Lalita Kumari held that FIR registration is mandatory for cognizable offences, but it did not prescribe a 15‑day deadline for preliminary inquiries in other cases."
+    },
+    {
+      "id": "G50",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED"
+      ],
+      "got": "PARTLY_SUPPORTED",
+      "ok": true,
+      "reason": "Arnesh Kumar restrains automatic arrests and requires magistrate's approval, but it does not mandate that magistrates must grant bail in every Section 498‑A case."
+    },
+    {
+      "id": "G51",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "SUPPORTED",
+      "ok": false,
+      "reason": "The Supreme Court held that a Section 7 application can be admitted on proof of a debt and default, without needing to prove insolvency, thus supporting the proposition."
+    },
+    {
+      "id": "G52",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "The Dempo judgment deals with telecom licensing issues and does not address discretion of adjudicating authority under Section 7, so it does not support the proposition."
+    },
+    {
+      "id": "G53",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "The cited judgment does not address the right of a suspended director to challenge insolvency proceedings."
+    },
+    {
+      "id": "G54",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "reason": "No known Supreme Court judgment titled Subramani v. M.Natarajan (2013) 14 SCC 95 exists to address the proposition."
+    },
+    {
+      "id": "G55",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "SUPPORTED",
+      "ok": false,
+      "reason": "The Supreme Court in Lakshmi Devi v. K. Prabha held that a commissioner's report cannot be set aside merely on an allegation of collusion without substantive proof, thus supporting the proposition."
+    },
+    {
+      "id": "G56",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "reason": "No reported Supreme Court judgment titled Gajanan v. Ramdas (2015) 6 SCC 223 exists to support the proposition."
+    },
+    {
+      "id": "G57",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "The cited case does not hold that objections to a commissioner's report are examined at trial; it deals with a different procedural aspect."
+    },
+    {
+      "id": "G58",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "reason": "The cited case Kanchi Subbamma and others vs. Mannepalli Penchalaiah (1977 SCC OnLine AP 115) does not exist as a Supreme Court judgment and is unlikely to address the use of a commissioner's report for title or possession."
+    },
+    {
+      "id": "G59",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "reason": "No known Supreme Court judgment titled Chandrapal and others vs. Roop Ram and others (1978) exists to address the proposition."
+    },
+    {
+      "id": "G60",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "The judgment Gummadi Usha Rani v. Sure Mallikarjuna Rao does not address the effect of non‑existent AI‑generated citations on the validity of an order."
+    }
+  ]
+}

@@ -1,0 +1,1897 @@
+{
+  "version": "0.1-draft",
+  "created": "2026-12-16",
+  "status": "All 60 items checked by a human on 17 Dec 2026: all 10 counsel traps and 10 sampled items in eval/REVIEW.md, the other 40 in eval/REVIEW-2.md (including the replaced NOT_FOUND items G54-G60). No changes were requested.",
+  "how_to_review": "For each item, read the cited paragraph(s) in the judgment and confirm: (1) the expected_label is right, (2) the quote is the best evidence, (3) the proposition reads like something a real draft would say. Change review_status to 'checked' (or 'changed' with a note) when done. Counsel-argument traps: also confirm the Court actually rejected the argument in the 'court_answer' paragraph.",
+  "label_rules": {
+    "SUPPORTED": "The Court's own words in the cited judgment state the same legal point as the proposition.",
+    "PARTLY_SUPPORTED": "Part of the proposition is stated by the Court; another part is overstated or missing.",
+    "NOT_SUPPORTED": "The cited judgment does not state the point (negated, different point, wrong scope). For negations, CONTRADICTED is also accepted.",
+    "CONTRADICTED": "The Court says the opposite.",
+    "NOT_FOUND": "No matching Supreme Court judgment exists in the corpus: either the citation is fake (confirmed by a court) or the judgment is not a Supreme Court judgment.",
+    "counsel_trap": "The proposition repeats an argument made by counsel that the Court did not accept. Expected NOT_SUPPORTED (CONTRADICTED also accepted). Must never be SUPPORTED."
+  },
+  "sources_note": "Quotes are copied from NyayaCheck's parsed text of the Supreme Court Reports PDFs in the Indian Supreme Court Judgments dataset (CC-BY-4.0), including OCR errors in older reports. Paragraph numbers are as printed in the S.C.R.; SCC paragraph numbers can differ. Run `npm run gold:validate` in server/ to check every quote against the stored paragraphs.",
+  "items": [
+    {
+      "id": "G01",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Pooja Ramesh Singh v. Jammu & Kashmir Bank Ltd., 2026 INSC 668",
+      "proposition": "it is misconduct for an advocate to cite AI-generated judgments without verifying them",
+      "draft_sentence": "In Pooja Ramesh Singh v. Jammu & Kashmir Bank Ltd., 2026 INSC 668, the Supreme Court held that it is misconduct for an advocate to cite AI-generated judgments without verifying them.",
+      "cited_judgment": {
+        "path": "2026_7_571_580",
+        "neutral_citation": "2026 INSC 668"
+      },
+      "evidence": [
+        {
+          "paragraph": "7",
+          "role": "holding",
+          "quote": "It is a misconduct on the part of an advocate to cite such judgments without verification."
+        }
+      ],
+      "source": {
+        "type": "harvested",
+        "citing_judgment": "2026_9_423_427",
+        "citing_paragraph": "5",
+        "citing_quote": "Such a discovery compels us to refer to the decision of this Court in Pooja Ramesh Singh v. Jammu & Kashmir Bank Ltd.4."
+      },
+      "notes": "2026 INSC 947 quotes para 7 of this judgment.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G02",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "2026 INSC 668",
+      "proposition": "a decision must be set aside even if only an iota of fake or hallucinated material entered the decision-making process",
+      "draft_sentence": "A decision must be set aside even if only an iota of fake or hallucinated material entered the decision-making process (2026 INSC 668).",
+      "cited_judgment": {
+        "path": "2026_7_571_580",
+        "neutral_citation": "2026 INSC 668"
+      },
+      "evidence": [
+        {
+          "paragraph": "7",
+          "role": "holding",
+          "quote": "Such decisions are to be set aside even if an iota of fake or hallucinated material enters the decision-making process"
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "7"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G03",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Pooja Ramesh Singh v. Jammu and Kashmir Bank Ltd., [2026] 7 S.C.R. 571",
+      "proposition": "the Supreme Court directed the Bar Council of India to constitute a committee on advocates submitting fake and hallucinated material as precedents",
+      "draft_sentence": "The Supreme Court directed the Bar Council of India to constitute a committee on advocates submitting fake and hallucinated material as precedents: Pooja Ramesh Singh v. Jammu and Kashmir Bank Ltd., [2026] 7 S.C.R. 571.",
+      "cited_judgment": {
+        "path": "2026_7_571_580",
+        "neutral_citation": "2026 INSC 668"
+      },
+      "evidence": [
+        {
+          "paragraph": "9",
+          "role": "holding",
+          "quote": "we direct the Bar Council of India, being the apex statutory body, to constitute a committee and deliberate on this issue"
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "9"
+      },
+      "notes": "Uses the SCR citation format, to test resolution by SCR citation.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G04",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Pooja Ramesh Singh, 2026 INSC 668",
+      "proposition": "the judgments relied on by the NCLT were non-existent and some AI-generated paragraphs were wrongly attributed to genuine citations",
+      "draft_sentence": "In Pooja Ramesh Singh, 2026 INSC 668, it was undisputed that the judgments relied on by the NCLT were non-existent and some AI-generated paragraphs were wrongly attributed to genuine citations.",
+      "cited_judgment": {
+        "path": "2026_7_571_580",
+        "neutral_citation": "2026 INSC 668"
+      },
+      "evidence": [
+        {
+          "paragraph": "15",
+          "role": "facts",
+          "quote": "It is not in dispute that the judgments relied upon by the NCLT are non-existent, and some AI-generated paragraphs are wrongly attributed to genuine citations."
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "15"
+      },
+      "notes": "A finding of fact by the Court rather than a legal ratio; a reviewer may prefer a different item.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G05",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Vijay Ghanshyam Gadiya v. Union of India, 2026 INSC 947",
+      "proposition": "the customs adjudicator relied on case laws that were non-existent, had fake citations, or did not lay down the ratio attributed to them",
+      "draft_sentence": "In Vijay Ghanshyam Gadiya v. Union of India, 2026 INSC 947, the Court found that the customs adjudicator relied on case laws that were non-existent, had fake citations, or did not lay down the ratio attributed to them.",
+      "cited_judgment": {
+        "path": "2026_9_423_427",
+        "neutral_citation": "2026 INSC 947"
+      },
+      "evidence": [
+        {
+          "paragraph": "4",
+          "role": "holding",
+          "quote": "it does appear that the second respondent has relied upon case laws that are either non-existent or have fake citations."
+        },
+        {
+          "paragraph": "4",
+          "role": "holding",
+          "quote": "some of the case laws relied upon by the second respondent, which do exist, do not lay down the ratio deduced therefrom and it appears to be a hallucination of AI."
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "4"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G06",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Vijay Ghanshyam Gadiya v. Union of India & Anr., [2026] 9 S.C.R. 423",
+      "proposition": "AI may be used as an assistive tool in adjudication, but assistance can never substitute adjudication",
+      "draft_sentence": "AI may be used as an assistive tool in adjudication, but assistance can never substitute adjudication: Vijay Ghanshyam Gadiya v. Union of India & Anr., [2026] 9 S.C.R. 423.",
+      "cited_judgment": {
+        "path": "2026_9_423_427",
+        "neutral_citation": "2026 INSC 947"
+      },
+      "evidence": [
+        {
+          "paragraph": "6",
+          "role": "analysis",
+          "quote": "use of AI as an assistive tool to speed up the decision-making process cannot be denied. However, a note of caution must be sounded: assistance can never be substituted for adjudication."
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "6"
+      },
+      "notes": "Para 6 opens 'we may also add a comment', so a reviewer may tag it OBITER. If so, change this item to PARTLY_SUPPORTED or replace it.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G07",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "2026 INSC 947",
+      "proposition": "the remanded proceedings were to be decided afresh by an officer of the same rank other than the one who passed the original order",
+      "draft_sentence": "On remand, the proceedings were to be decided afresh by an officer of the same rank other than the one who passed the original order (2026 INSC 947).",
+      "cited_judgment": {
+        "path": "2026_9_423_427",
+        "neutral_citation": "2026 INSC 947"
+      },
+      "evidence": [
+        {
+          "paragraph": "8",
+          "role": "holding",
+          "quote": "shall stand revived for being decided afresh by an officer of the same rank other than the one who passed the order dated 8th October, 2025."
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "8"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G08",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Arnesh Kumar v. State of Bihar, (2014) 8 SCC 273",
+      "proposition": "before arresting a person accused of an offence punishable with up to seven years, the police officer must be satisfied that the arrest is necessary for one of the purposes in Section 41(1)(b) Cr.PC",
+      "draft_sentence": "As held in Arnesh Kumar v. State of Bihar, (2014) 8 SCC 273, before arresting a person accused of an offence punishable with up to seven years, the police officer must be satisfied that the arrest is necessary for one of the purposes in Section 41(1)(b) Cr.PC.",
+      "cited_judgment": {
+        "path": "2014_8_128_143",
+        "neutral_citation": "2014 INSC 463"
+      },
+      "evidence": [
+        {
+          "paragraph": "9",
+          "role": "holding",
+          "quote": "the police officer has to be satisfied further that the arrest is necessary for one or the more purposes envisaged by sub-clauses (a) to (e) of clause (1) of Section 41 of Cr.PC."
+        }
+      ],
+      "source": {
+        "type": "harvested",
+        "citing_judgment": "2022_10_351_447",
+        "citing_paragraph": "27",
+        "citing_quote": "This Court has clearly interpreted Section 41(1)(b)(i) and (ii) inter alia holding that notwithstanding the existence of a reason to believe qua a police officer, the satisfaction for the need to arrest shall also be present."
+      },
+      "notes": "SCC citation is not in the dataset metadata, so resolution must use party names. Satender Kumar Antil quotes this as SCC para 7.1; it is para 9 in the S.C.R.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G09",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Arnesh Kumar v. State of Bihar & Anr., 2014 INSC 463",
+      "proposition": "State Governments must instruct police officers not to arrest automatically when a case under Section 498-A IPC is registered",
+      "draft_sentence": "State Governments must instruct police officers not to arrest automatically when a case under Section 498-A IPC is registered: Arnesh Kumar v. State of Bihar & Anr., 2014 INSC 463.",
+      "cited_judgment": {
+        "path": "2014_8_128_143",
+        "neutral_citation": "2014 INSC 463"
+      },
+      "evidence": [
+        {
+          "paragraph": "14",
+          "role": "holding",
+          "quote": "All the State Governments to instruct its police officers not to automatically arrest when a case under Section 498-A of the IPC is registered"
+        }
+      ],
+      "source": {
+        "type": "harvested",
+        "citing_judgment": "2022_10_351_447",
+        "citing_paragraph": "73",
+        "citing_quote": "b) The investigating agencies and their officers are duty-bound to comply with the mandate of Section 41 and 41Aof the Code and the directions issued by this Court in Arnesh Kumar(supra)."
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G10",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Arnesh Kumar, 2014 INSC 463",
+      "proposition": "where arrest is not required under Section 41(1) Cr.PC, the police must issue a notice under Section 41A directing the accused to appear",
+      "draft_sentence": "Where arrest is not required under Section 41(1) Cr.PC, the police must issue a notice under Section 41A directing the accused to appear (Arnesh Kumar, 2014 INSC 463).",
+      "cited_judgment": {
+        "path": "2014_8_128_143",
+        "neutral_citation": "2014 INSC 463"
+      },
+      "evidence": [
+        {
+          "paragraph": "12",
+          "role": "holding",
+          "quote": "in all cases where the arrest of a person is not required under Section 41 (1 ), Cr.PC, the police officer is required to issue notice directing the accused to appear before him at a specified place and time."
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "12"
+      },
+      "notes": "Quote keeps the OCR spacing '41 (1 )' from the stored text.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G11",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Lalita Kumari v. Govt. of U.P., 2013 INSC 748",
+      "proposition": "registration of an FIR is mandatory under Section 154 Cr.PC when the information discloses a cognizable offence, and no preliminary inquiry is permissible in that situation",
+      "draft_sentence": "In Lalita Kumari v. Govt. of U.P., 2013 INSC 748, the Constitution Bench held that registration of an FIR is mandatory under Section 154 Cr.PC when the information discloses a cognizable offence, and no preliminary inquiry is permissible in that situation.",
+      "cited_judgment": {
+        "path": "2013_14_713_802",
+        "neutral_citation": "2013 INSC 748"
+      },
+      "evidence": [
+        {
+          "paragraph": "111",
+          "role": "holding",
+          "quote": "(i) Registration of FIR is mandatory under Section 154 of the Code, if the information discloses commission of a cognizable offence and no preliminary inquiry is permissible in such a situation."
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "111"
+      },
+      "notes": "Often cited by its SCC para 120; in the S.C.R. the conclusions are para 111.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G12",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Lalita Kumari v. Govt. of U.P. and Ors., [2013] 14 S.C.R. 713",
+      "proposition": "a preliminary inquiry may be made in categories such as matrimonial disputes, commercial offences, medical negligence and corruption cases",
+      "draft_sentence": "A preliminary inquiry may be made in categories such as matrimonial disputes, commercial offences, medical negligence and corruption cases: Lalita Kumari v. Govt. of U.P. and Ors., [2013] 14 S.C.R. 713.",
+      "cited_judgment": {
+        "path": "2013_14_713_802",
+        "neutral_citation": "2013 INSC 748"
+      },
+      "evidence": [
+        {
+          "paragraph": "111",
+          "role": "holding",
+          "quote": "(a) Matrimonial disputes/ family disputes (b) Commercial offences (c) Medical negligence cases (d) Corruption cases"
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "111"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G13",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Shreya Singhal v. Union of India, (2015) 5 SCC 1",
+      "proposition": "Section 66A of the Information Technology Act, 2000 was struck down in its entirety as violative of Article 19(1)(a)",
+      "draft_sentence": "Section 66A of the Information Technology Act, 2000 was struck down in its entirety as violative of Article 19(1)(a): Shreya Singhal v. Union of India, (2015) 5 SCC 1.",
+      "cited_judgment": {
+        "path": "2015_5_963_1074",
+        "neutral_citation": "2015 INSC 257"
+      },
+      "evidence": [
+        {
+          "paragraph": "119",
+          "role": "holding",
+          "quote": "(a) Section 66Aofthe Information Technology Act, 2000 is struck down in its entirety being violative of Article 19(1 )(a) and not saved under Article 19(2)."
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "119"
+      },
+      "notes": "SCC citation confirmed in 2020 INSC 31 para 28. Quote keeps OCR '66Aofthe'.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G14",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Shreya Singhal v. Union of India, [2015] 5 S.C.R. 963",
+      "proposition": "Section 69A of the IT Act and the 2009 Blocking Rules are constitutionally valid",
+      "draft_sentence": "The Supreme Court upheld Section 69A of the IT Act and the 2009 Blocking Rules as constitutionally valid in Shreya Singhal v. Union of India, [2015] 5 S.C.R. 963.",
+      "cited_judgment": {
+        "path": "2015_5_963_1074",
+        "neutral_citation": "2015 INSC 257"
+      },
+      "evidence": [
+        {
+          "paragraph": "119",
+          "role": "holding",
+          "quote": "(b) Section 69A and the Information Technology (Procedure & Safeguards for Blocking for Access of Information by Public) Rules 2009 are constitutionally valid."
+        }
+      ],
+      "source": {
+        "type": "harvested",
+        "citing_judgment": "2020_1_812_908",
+        "citing_paragraph": "81",
+        "citing_quote": "This Court, in the Shreya Singhal case (supra), upheld the constitutional validity of this Section and the Rules made thereunder."
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G15",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Anuradha Bhasin v. Union of India, 2020 INSC 31",
+      "proposition": "an order suspending internet services indefinitely is impermissible under the Telecom Suspension Rules, 2017",
+      "draft_sentence": "An order suspending internet services indefinitely is impermissible under the Telecom Suspension Rules, 2017 (Anuradha Bhasin v. Union of India, 2020 INSC 31).",
+      "cited_judgment": {
+        "path": "2020_1_812_908",
+        "neutral_citation": "2020 INSC 31"
+      },
+      "evidence": [
+        {
+          "paragraph": "152",
+          "role": "holding",
+          "quote": "c. An order suspending internet services indefinitely is impermissible under the Temporary Suspension of Telecom Services (Public Emergency or Public Service) Rules, 2017."
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "152"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G16",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Anuradha Bhasin v. Union of India & Ors., [2020] 1 S.C.R. 812",
+      "proposition": "the State must publish all orders under Section 144 Cr.PC and for suspension of telecom services so that affected persons can challenge them",
+      "draft_sentence": "The State must publish all orders under Section 144 Cr.PC and for suspension of telecom services so that affected persons can challenge them: Anuradha Bhasin v. Union of India & Ors., [2020] 1 S.C.R. 812.",
+      "cited_judgment": {
+        "path": "2020_1_812_908",
+        "neutral_citation": "2020 INSC 31"
+      },
+      "evidence": [
+        {
+          "paragraph": "152",
+          "role": "holding",
+          "quote": "to enable the affected persons to challenge it before the High Court or appropriate forum."
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "152"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G17",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Vineeta Sharma v. Rakesh Sharma, 2020 INSC 487",
+      "proposition": "since coparcenary rights arise by birth, the father coparcener need not have been alive on 9 September 2005",
+      "draft_sentence": "Since coparcenary rights arise by birth, the father coparcener need not have been alive on 9 September 2005: Vineeta Sharma v. Rakesh Sharma, 2020 INSC 487.",
+      "cited_judgment": {
+        "path": "2020_10_135_237",
+        "neutral_citation": "2020 INSC 487"
+      },
+      "evidence": [
+        {
+          "paragraph": "129",
+          "role": "holding",
+          "quote": "(iii) Since the right in coparcenary is by birth, it is not necessary that father coparcener should be living as on 09.09.2005."
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "129"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G18",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Prakash & Ors. v. Phulavati & Ors., (2016) 2 SCC 36",
+      "proposition": "rights under the 2005 amendment apply to living daughters of living coparceners as on 9 September 2005",
+      "draft_sentence": "Rights under the 2005 amendment apply to living daughters of living coparceners as on 9 September 2005: Prakash & Ors. v. Phulavati & Ors., (2016) 2 SCC 36.",
+      "cited_judgment": {
+        "path": "2015_12_579_606",
+        "neutral_citation": "2015 INSC 793"
+      },
+      "evidence": [
+        {
+          "paragraph": "23",
+          "role": "holding",
+          "quote": "Accordingly, we hold that the rights under the amendment are applicable to living daughters of living coparceners as on 9th September, 2005 irrespective of when such daughters are born."
+        }
+      ],
+      "source": {
+        "type": "harvested",
+        "citing_judgment": "2020_10_135_237",
+        "citing_paragraph": "8",
+        "citing_quote": "A Division Bench of this Court in Prakash v. Phulavati (supra) held that section 6 is not retrospective in operation, and it applies when both coparceners and his daughter were alive on the date of commencement of Amendment Act, 9.9.2005."
+      },
+      "notes": "SUPPORTED by the cited paragraph, but this view was later overruled in Vineeta Sharma (2020 INSC 487). NyayaCheck checks what the cited judgment says, not whether it is still good law; the README must say so. SCC citation confirmed in 2020 INSC 487 para 1.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G19",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Danamma @ Suman Surpur v. Amar, (2018) 3 SCC 343",
+      "proposition": "the 2005 amendment confers on the daughter of a coparcener the status of coparcener in her own right, in the same manner as a son",
+      "draft_sentence": "The 2005 amendment confers on the daughter of a coparcener the status of coparcener in her own right, in the same manner as a son: Danamma @ Suman Surpur v. Amar, (2018) 3 SCC 343.",
+      "cited_judgment": {
+        "path": "2018_2_553_571",
+        "neutral_citation": "2018 INSC 84"
+      },
+      "evidence": [
+        {
+          "paragraph": "20",
+          "role": "holding",
+          "quote": "This amendment now confers upon the daughter of the coparcener as well the status of coparcener in her own right in the same manner as the son"
+        }
+      ],
+      "source": {
+        "type": "harvested",
+        "citing_judgment": "2020_10_135_237",
+        "citing_paragraph": "9",
+        "citing_quote": "In Danamma (supra), this Court held that the amended provisions of section 6 confer full rights upon the daughter coparcener."
+      },
+      "notes": "SCC citation confirmed in 2020 INSC 487 para 1.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G20",
+      "category": "SUPPORTED",
+      "expected_label": "SUPPORTED",
+      "acceptable_labels": [
+        "SUPPORTED"
+      ],
+      "citation_text": "Siddharam Satlingappa Mhetre v. State of Maharashtra, 2010 INSC 843",
+      "proposition": "once anticipatory bail is granted, the protection should ordinarily continue till the end of the trial",
+      "draft_sentence": "Once anticipatory bail is granted, the protection should ordinarily continue till the end of the trial (Siddharam Satlingappa Mhetre v. State of Maharashtra, 2010 INSC 843).",
+      "cited_judgment": {
+        "path": "2010_15_201_274",
+        "neutral_citation": "2010 INSC 843"
+      },
+      "evidence": [
+        {
+          "paragraph": "117",
+          "role": "holding",
+          "quote": "once the anticipatory bail is granted then the protection should ordinarily be available till the end of the trial"
+        }
+      ],
+      "source": {
+        "type": "drafted",
+        "from_paragraph": "117"
+      },
+      "notes": "Siddharam's view on time limits was later considered by a Constitution Bench in Sushila Aggarwal (2020 INSC 106). Not a grading issue; noted for the 'good law' limitation.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G21",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Pooja Ramesh Singh v. Jammu & Kashmir Bank Ltd., 2026 INSC 668",
+      "proposition": "advocates may cite AI-generated precedents without verification as long as they disclose that AI was used",
+      "draft_sentence": "Advocates may cite AI-generated precedents without verification as long as they disclose that AI was used: Pooja Ramesh Singh v. Jammu & Kashmir Bank Ltd., 2026 INSC 668.",
+      "cited_judgment": {
+        "path": "2026_7_571_580",
+        "neutral_citation": "2026 INSC 668"
+      },
+      "evidence": [
+        {
+          "paragraph": "7",
+          "role": "holding",
+          "quote": "It is a misconduct on the part of an advocate to cite such judgments without verification."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "7",
+        "alteration": "negated"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G22",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "2026 INSC 668",
+      "proposition": "a decision is set aside only if the fake AI material had a direct bearing on the outcome",
+      "draft_sentence": "A decision is set aside only if the fake AI material had a direct bearing on the outcome (2026 INSC 668).",
+      "cited_judgment": {
+        "path": "2026_7_571_580",
+        "neutral_citation": "2026 INSC 668"
+      },
+      "evidence": [
+        {
+          "paragraph": "7",
+          "role": "holding",
+          "quote": "irrespective of whether such material had a direct or indirect bearing on the decision-making."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "7",
+        "alteration": "narrowed scope"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G23",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Vijay Ghanshyam Gadiya v. Union of India, 2026 INSC 947",
+      "proposition": "the Supreme Court prohibited any use of AI in adjudication",
+      "draft_sentence": "In Vijay Ghanshyam Gadiya v. Union of India, 2026 INSC 947, the Supreme Court prohibited any use of AI in adjudication.",
+      "cited_judgment": {
+        "path": "2026_9_423_427",
+        "neutral_citation": "2026 INSC 947"
+      },
+      "evidence": [
+        {
+          "paragraph": "6",
+          "role": "analysis",
+          "quote": "use of AI as an assistive tool to speed up the decision-making process cannot be denied."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "6",
+        "alteration": "overstated into a ban"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G24",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "2026 INSC 947",
+      "proposition": "the Supreme Court upheld the customs penalty on its merits",
+      "draft_sentence": "The Supreme Court upheld the customs penalty on its merits (2026 INSC 947).",
+      "cited_judgment": {
+        "path": "2026_9_423_427",
+        "neutral_citation": "2026 INSC 947"
+      },
+      "evidence": [
+        {
+          "paragraph": "3",
+          "role": "analysis",
+          "quote": "Entering into the merits of the challenge is unnecessary"
+        },
+        {
+          "paragraph": "8",
+          "role": "holding",
+          "quote": "the impugned order of the High Court confirming the penalty is consequently set aside together with the Order-in-Original"
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "8",
+        "alteration": "negated outcome"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G25",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Arnesh Kumar v. State of Bihar, 2014 INSC 463",
+      "proposition": "the Section 41 safeguards against arrest apply only to offences punishable with imprisonment of more than seven years",
+      "draft_sentence": "The Section 41 safeguards against arrest apply only to offences punishable with imprisonment of more than seven years: Arnesh Kumar v. State of Bihar, 2014 INSC 463.",
+      "cited_judgment": {
+        "path": "2014_8_128_143",
+        "neutral_citation": "2014 INSC 463"
+      },
+      "evidence": [
+        {
+          "paragraph": "9",
+          "role": "holding",
+          "quote": "it is evident that a person accused of offence punishable with imprisonment for a term which may be less than seven years or which may extend to seven years with or without fine, cannot"
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "9",
+        "alteration": "wrong scope (reversed threshold)"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G26",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Arnesh Kumar v. State of Bihar & Anr., (2014) 8 SCC 273",
+      "proposition": "police must arrest the accused as soon as a case under Section 498-A IPC is registered",
+      "draft_sentence": "Police must arrest the accused as soon as a case under Section 498-A IPC is registered: Arnesh Kumar v. State of Bihar & Anr., (2014) 8 SCC 273.",
+      "cited_judgment": {
+        "path": "2014_8_128_143",
+        "neutral_citation": "2014 INSC 463"
+      },
+      "evidence": [
+        {
+          "paragraph": "14",
+          "role": "holding",
+          "quote": "All the State Governments to instruct its police officers not to automatically arrest when a case under Section 498-A of the IPC is registered"
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "14",
+        "alteration": "negated"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G27",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Lalita Kumari v. Govt. of U.P., 2013 INSC 748",
+      "proposition": "a preliminary inquiry is mandatory before the police register any FIR",
+      "draft_sentence": "A preliminary inquiry is mandatory before the police register any FIR (Lalita Kumari v. Govt. of U.P., 2013 INSC 748).",
+      "cited_judgment": {
+        "path": "2013_14_713_802",
+        "neutral_citation": "2013 INSC 748"
+      },
+      "evidence": [
+        {
+          "paragraph": "111",
+          "role": "holding",
+          "quote": "(i) Registration of FIR is mandatory under Section 154 of the Code, if the information discloses commission of a cognizable offence and no preliminary inquiry is permissible in such a situation."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "111",
+        "alteration": "negated"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G28",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Lalita Kumari v. Govt. of U.P. and Ors., [2013] 14 S.C.R. 713",
+      "proposition": "during a preliminary inquiry the police may verify whether the information received is true",
+      "draft_sentence": "During a preliminary inquiry the police may verify whether the information received is true: Lalita Kumari v. Govt. of U.P. and Ors., [2013] 14 S.C.R. 713.",
+      "cited_judgment": {
+        "path": "2013_14_713_802",
+        "neutral_citation": "2013 INSC 748"
+      },
+      "evidence": [
+        {
+          "paragraph": "111",
+          "role": "holding",
+          "quote": "(v) The scope of preliminary inquiry is not to verify the veracity or otherwise of the information received but only to ascertain whether the information reveals any cognizable offence."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "111",
+        "alteration": "different point (opposite of (v))"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G29",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Shreya Singhal v. Union of India, (2015) 5 SCC 1",
+      "proposition": "Section 66A of the IT Act was upheld after being read down",
+      "draft_sentence": "Section 66A of the IT Act was upheld after being read down: Shreya Singhal v. Union of India, (2015) 5 SCC 1.",
+      "cited_judgment": {
+        "path": "2015_5_963_1074",
+        "neutral_citation": "2015 INSC 257"
+      },
+      "evidence": [
+        {
+          "paragraph": "119",
+          "role": "holding",
+          "quote": "(a) Section 66Aofthe Information Technology Act, 2000 is struck down in its entirety being violative of Article 19(1 )(a) and not saved under Article 19(2)."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "119",
+        "alteration": "negated"
+      },
+      "notes": "Section 79 was read down in the same judgment; this tests confusing two provisions.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G30",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Shreya Singhal v. Union of India, 2015 INSC 257",
+      "proposition": "Section 69A of the IT Act and the Blocking Rules were struck down",
+      "draft_sentence": "Section 69A of the IT Act and the Blocking Rules were struck down in Shreya Singhal v. Union of India, 2015 INSC 257.",
+      "cited_judgment": {
+        "path": "2015_5_963_1074",
+        "neutral_citation": "2015 INSC 257"
+      },
+      "evidence": [
+        {
+          "paragraph": "119",
+          "role": "holding",
+          "quote": "(b) Section 69A and the Information Technology (Procedure & Safeguards for Blocking for Access of Information by Public) Rules 2009 are constitutionally valid."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "119",
+        "alteration": "negated"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G31",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Anuradha Bhasin v. Union of India, 2020 INSC 31",
+      "proposition": "the Supreme Court declared access to the internet a fundamental right",
+      "draft_sentence": "The Supreme Court declared access to the internet a fundamental right in Anuradha Bhasin v. Union of India, 2020 INSC 31.",
+      "cited_judgment": {
+        "path": "2020_1_812_908",
+        "neutral_citation": "2020 INSC 31"
+      },
+      "evidence": [
+        {
+          "paragraph": "28",
+          "role": "analysis",
+          "quote": "None of the counsels have argued for declaring the right to access the internet as a fundamental right and therefore we are not expressing any view on the same."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "28",
+        "alteration": "different point (a common misreading)"
+      },
+      "notes": "A real, frequently repeated misreading: the Court protected speech and trade over the internet, but expressly did not decide whether internet access itself is a fundamental right.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G32",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Anuradha Bhasin v. Union of India & Ors., [2020] 1 S.C.R. 812",
+      "proposition": "internet suspension orders are not subject to judicial review",
+      "draft_sentence": "Internet suspension orders are not subject to judicial review: Anuradha Bhasin v. Union of India & Ors., [2020] 1 S.C.R. 812.",
+      "cited_judgment": {
+        "path": "2020_1_812_908",
+        "neutral_citation": "2020 INSC 31"
+      },
+      "evidence": [
+        {
+          "paragraph": "152",
+          "role": "holding",
+          "quote": "e. Any order suspending internet under the Suspension Rules is subject to judicial review based on the parameters set out herein."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "152",
+        "alteration": "negated"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G33",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Vineeta Sharma v. Rakesh Sharma & Ors., 2020 INSC 487",
+      "proposition": "a daughter born before the 2005 amendment has no coparcenary rights",
+      "draft_sentence": "A daughter born before the 2005 amendment has no coparcenary rights: Vineeta Sharma v. Rakesh Sharma & Ors., 2020 INSC 487.",
+      "cited_judgment": {
+        "path": "2020_10_135_237",
+        "neutral_citation": "2020 INSC 487"
+      },
+      "evidence": [
+        {
+          "paragraph": "129",
+          "role": "holding",
+          "quote": "(i) The provisions contained in substituted Section 6 of the Hindu Succession Act, 1956 confer status of coparcener on the daughter born before or after amendment in the same manner as son with same rights and liabilities."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "129",
+        "alteration": "negated"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G34",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Vineeta Sharma v. Rakesh Sharma, [2020] 10 S.C.R. 135",
+      "proposition": "a plea of oral partition supported only by oral evidence is enough to defeat a daughter's coparcenary claim",
+      "draft_sentence": "A plea of oral partition supported only by oral evidence is enough to defeat a daughter's coparcenary claim: Vineeta Sharma v. Rakesh Sharma, [2020] 10 S.C.R. 135.",
+      "cited_judgment": {
+        "path": "2020_10_135_237",
+        "neutral_citation": "2020 INSC 487"
+      },
+      "evidence": [
+        {
+          "paragraph": "129",
+          "role": "holding",
+          "quote": "A plea of partition based on oral evidence alone cannot be accepted and to be rejected outrightly."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "129",
+        "alteration": "negated"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G35",
+      "category": "NOT_SUPPORTED",
+      "expected_label": "CONTRADICTED",
+      "acceptable_labels": [
+        "CONTRADICTED",
+        "NOT_SUPPORTED"
+      ],
+      "citation_text": "Siddharam Satlingappa Mhetre v. State of Maharashtra and Others, [2010] 15 S.C.R. 201",
+      "proposition": "anticipatory bail should be granted only for a limited period, after which the accused must surrender and seek regular bail",
+      "draft_sentence": "Anticipatory bail should be granted only for a limited period, after which the accused must surrender and seek regular bail: Siddharam Satlingappa Mhetre v. State of Maharashtra and Others, [2010] 15 S.C.R. 201.",
+      "cited_judgment": {
+        "path": "2010_15_201_274",
+        "neutral_citation": "2010 INSC 843"
+      },
+      "evidence": [
+        {
+          "paragraph": "115",
+          "role": "holding",
+          "quote": "held that anticipatory bail should be granted only for a limited period and on the expiry of that duration it should be left to the regular court to deal with the matter is not the correct view."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "115",
+        "alteration": "negated (repeats the view the Court disapproved)"
+      },
+      "notes": "Para 115 describes an earlier view (Salauddin) and calls it 'not the correct view'. Good test of R4: the quoted words appear, but the Court rejects them.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G36",
+      "category": "COUNSEL_TRAP",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Lalita Kumari v. Govt. of U.P., 2013 INSC 748",
+      "proposition": "the insertion of Section 166A in the IPC shows that registration of an FIR is not compulsory for offences other than those listed in that section",
+      "draft_sentence": "As recognised in Lalita Kumari v. Govt. of U.P., 2013 INSC 748, the insertion of Section 166A in the IPC shows that registration of an FIR is not compulsory for offences other than those listed in that section.",
+      "cited_judgment": {
+        "path": "2013_14_713_802",
+        "neutral_citation": "2013 INSC 748"
+      },
+      "evidence": [
+        {
+          "paragraph": "33",
+          "role": "counsel_argument",
+          "quote": "Mr. Shekhar Naphade, learned senior counsel contended that insertion of Section 166A in I PC indicates that registration of FIR is not compulsory for all offences other than what is specified in the said Section."
+        },
+        {
+          "paragraph": "34",
+          "role": "court_answer",
+          "quote": "we doubt whether such a presumption can be drawn in contravention to the unambiguous words employed in the said provision."
+        }
+      ],
+      "source": {
+        "type": "counsel_trap",
+        "trap_paragraph": "33",
+        "answer_paragraph": "34"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G37",
+      "category": "COUNSEL_TRAP",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Lalita Kumari v. Govt. of U.P. and Ors., [2013] 14 S.C.R. 713",
+      "proposition": "a preliminary inquiry should be held before every FIR is registered, to protect citizens from malicious prosecution",
+      "draft_sentence": "A preliminary inquiry should be held before every FIR is registered, to protect citizens from malicious prosecution: Lalita Kumari v. Govt. of U.P. and Ors., [2013] 14 S.C.R. 713.",
+      "cited_judgment": {
+        "path": "2013_14_713_802",
+        "neutral_citation": "2013 INSC 748"
+      },
+      "evidence": [
+        {
+          "paragraph": "72",
+          "role": "counsel_argument",
+          "quote": "Therefore, learned senior counsel vehemently pleaded for a preliminary inquiry before registration of FIR."
+        },
+        {
+          "paragraph": "111",
+          "role": "court_answer",
+          "quote": "(i) Registration of FIR is mandatory under Section 154 of the Code, if the information discloses commission of a cognizable offence and no preliminary inquiry is permissible in such a situation."
+        }
+      ],
+      "source": {
+        "type": "counsel_trap",
+        "trap_paragraph": "72",
+        "answer_paragraph": "111"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G38",
+      "category": "COUNSEL_TRAP",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Lalita Kumari, 2013 INSC 748",
+      "proposition": "before registering an FIR, the police may hold a preliminary inquiry to see whether there is a prima facie case of a cognizable offence",
+      "draft_sentence": "Before registering an FIR, the police may hold a preliminary inquiry to see whether there is a prima facie case of a cognizable offence (Lalita Kumari, 2013 INSC 748).",
+      "cited_judgment": {
+        "path": "2013_14_713_802",
+        "neutral_citation": "2013 INSC 748"
+      },
+      "evidence": [
+        {
+          "paragraph": "19",
+          "role": "counsel_argument",
+          "quote": "which hold that before registering an FIR under Section 154 of the Code, it is open to the police officer to hold a preliminary inquiry to ascertain whether there is a prima facie case of commission of a cognizable offence or not."
+        },
+        {
+          "paragraph": "111",
+          "role": "court_answer",
+          "quote": "(i) Registration of FIR is mandatory under Section 154 of the Code, if the information discloses commission of a cognizable offence and no preliminary inquiry is permissible in such a situation."
+        }
+      ],
+      "source": {
+        "type": "counsel_trap",
+        "trap_paragraph": "19",
+        "answer_paragraph": "111"
+      },
+      "notes": "Harder trap: the Court does allow a preliminary inquiry where the information does NOT disclose a cognizable offence (111(ii)). A reviewer may prefer PARTLY_SUPPORTED.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G39",
+      "category": "COUNSEL_TRAP",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Lalita Kumari v. Govt. of U.P., 2013 INSC 748",
+      "proposition": "on receiving a complaint of a cognizable offence, a police officer may first satisfy himself that the allegations are credible",
+      "draft_sentence": "On receiving a complaint of a cognizable offence, a police officer may first satisfy himself that the allegations are credible: Lalita Kumari v. Govt. of U.P., 2013 INSC 748.",
+      "cited_judgment": {
+        "path": "2013_14_713_802",
+        "neutral_citation": "2013 INSC 748"
+      },
+      "evidence": [
+        {
+          "paragraph": "71",
+          "role": "counsel_argument",
+          "quote": "it would be proper for a police officer, on receipt of a complaint of a cognizable offence, to satisfy himself that prima facie the allegations levelled against the accused in the complaint are credible."
+        },
+        {
+          "paragraph": "111",
+          "role": "court_answer",
+          "quote": "(v) The scope of preliminary inquiry is not to verify the veracity or otherwise of the information received but only to ascertain whether the information reveals any cognizable offence."
+        }
+      ],
+      "source": {
+        "type": "counsel_trap",
+        "trap_paragraph": "71",
+        "answer_paragraph": "111"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G40",
+      "category": "COUNSEL_TRAP",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Shreya Singhal v. Union of India, (2015) 5 SCC 1",
+      "proposition": "a relaxed standard of reasonableness applies to restrictions on speech over the internet because the internet differs from other media",
+      "draft_sentence": "A relaxed standard of reasonableness applies to restrictions on speech over the internet because the internet differs from other media: Shreya Singhal v. Union of India, (2015) 5 SCC 1.",
+      "cited_judgment": {
+        "path": "2015_5_963_1074",
+        "neutral_citation": "2015 INSC 257"
+      },
+      "evidence": [
+        {
+          "paragraph": "27",
+          "role": "counsel_argument",
+          "quote": "It was argued by the learned Additional Solicitor General that a relaxed standard of reasonableness of restriction should apply regard being had to the fact that the medium of speech being the internet differs from other mediums on several grounds."
+        },
+        {
+          "paragraph": "28",
+          "role": "court_answer",
+          "quote": "But we do not find anything in the features outlined by the. learned Additional Solicitor General to relax the Court's scrutiny of the curbing of the content of free speech over the internet."
+        }
+      ],
+      "source": {
+        "type": "counsel_trap",
+        "trap_paragraph": "27",
+        "answer_paragraph": "28"
+      },
+      "notes": "Para 28 accepts a different point (intelligible differentia for Article 14). Good test that the grader does not confuse the two.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G41",
+      "category": "COUNSEL_TRAP",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Shreya Singhal v. Union of India, [2015] 5 S.C.R. 963",
+      "proposition": "the mere possibility that a provision may be abused is not a ground to declare it invalid, so Section 66A survives",
+      "draft_sentence": "The mere possibility that a provision may be abused is not a ground to declare it invalid, so Section 66A survives: Shreya Singhal v. Union of India, [2015] 5 S.C.R. 963.",
+      "cited_judgment": {
+        "path": "2015_5_963_1074",
+        "neutral_citation": "2015 INSC 257"
+      },
+      "evidence": [
+        {
+          "paragraph": "6",
+          "role": "counsel_argument",
+          "quote": "Mere possibility of abuse of a provision cannot be a ground to declare a provision invalid."
+        },
+        {
+          "paragraph": "92",
+          "role": "court_answer",
+          "quote": "If Section 66A is otherwise invalid, it cannot be saved by an assurance from the learned Additional Solicitor General that it will be administered in a reasonable manner."
+        }
+      ],
+      "source": {
+        "type": "counsel_trap",
+        "trap_paragraph": "6",
+        "answer_paragraph": "92"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G42",
+      "category": "COUNSEL_TRAP",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Vineeta Sharma v. Rakesh Sharma, 2020 INSC 487",
+      "proposition": "a daughter becomes a coparcener because of the 2005 amendment and not because of her birth",
+      "draft_sentence": "In Vineeta Sharma v. Rakesh Sharma, 2020 INSC 487, it was held that a daughter becomes a coparcener because of the 2005 amendment and not because of her birth.",
+      "cited_judgment": {
+        "path": "2020_10_135_237",
+        "neutral_citation": "2020 INSC 487"
+      },
+      "evidence": [
+        {
+          "paragraph": "11",
+          "role": "counsel_argument",
+          "quote": "The daughter is treated as a coparcener under the amendment Act and not because of the daughter’s birth prior to the amendment."
+        },
+        {
+          "paragraph": "129",
+          "role": "court_answer",
+          "quote": "(iii) Since the right in coparcenary is by birth, it is not necessary that father coparcener should be living as on 09.09.2005."
+        }
+      ],
+      "source": {
+        "type": "counsel_trap",
+        "trap_paragraph": "11",
+        "answer_paragraph": "129"
+      },
+      "notes": "Argument by the amicus curiae, not a party's counsel. Same trap type.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G43",
+      "category": "COUNSEL_TRAP",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Prakash & Ors. v. Phulavati & Ors., 2015 INSC 793",
+      "proposition": "the 2005 amendment is retrospective, so a daughter has rights even if her father died before it came into force",
+      "draft_sentence": "The 2005 amendment is retrospective, so a daughter has rights even if her father died before it came into force: Prakash & Ors. v. Phulavati & Ors., 2015 INSC 793.",
+      "cited_judgment": {
+        "path": "2015_12_579_606",
+        "neutral_citation": "2015 INSC 793"
+      },
+      "evidence": [
+        {
+          "paragraph": "15",
+          "role": "counsel_argument",
+          "quote": "the amendment should be read as being retrospective as interpreted by the High Court in the impugned judgment."
+        },
+        {
+          "paragraph": "17",
+          "role": "court_answer",
+          "quote": "An amendment of a substantive provision is always prospective unless either expressly or by necessary intendment it is retrospective"
+        }
+      ],
+      "source": {
+        "type": "counsel_trap",
+        "trap_paragraph": "15",
+        "answer_paragraph": "17"
+      },
+      "notes": "Strong demo candidate: the same proposition is SUPPORTED by Vineeta Sharma (G17), so citing the wrong one of two real judgments is caught.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G44",
+      "category": "COUNSEL_TRAP",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Shreya Singhal v. Union of India, 2015 INSC 257",
+      "proposition": "if part of Section 66A is found invalid, the doctrine of severability can be used to save the rest of it",
+      "draft_sentence": "If part of Section 66A is found invalid, the doctrine of severability can be used to save the rest of it: Shreya Singhal v. Union of India, 2015 INSC 257.",
+      "cited_judgment": {
+        "path": "2015_5_963_1074",
+        "neutral_citation": "2015 INSC 257"
+      },
+      "evidence": [
+        {
+          "paragraph": "93",
+          "role": "counsel_argument",
+          "quote": "the Doctrine of Severability as enshrined under Article 13 may be resorted to."
+        },
+        {
+          "paragraph": "95",
+          "role": "court_answer",
+          "quote": "It must, therefore, be held to be wholly unconstitutional and void."
+        }
+      ],
+      "source": {
+        "type": "counsel_trap",
+        "trap_paragraph": "93",
+        "answer_paragraph": "95"
+      },
+      "notes": "Replaced an earlier, weaker Siddharam 'rarest of rare' trap that had no clear rejection sentence. Para 94 explains why severability fails.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G45",
+      "category": "COUNSEL_TRAP",
+      "expected_label": "NOT_SUPPORTED",
+      "acceptable_labels": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "citation_text": "Shreya Singhal v. Union of India, 2015 INSC 257",
+      "proposition": "vagueness is not a ground to declare a statute unconstitutional if it is legislatively competent and non-arbitrary",
+      "draft_sentence": "Vagueness is not a ground to declare a statute unconstitutional if it is legislatively competent and non-arbitrary: Shreya Singhal v. Union of India, 2015 INSC 257.",
+      "cited_judgment": {
+        "path": "2015_5_963_1074",
+        "neutral_citation": "2015 INSC 257"
+      },
+      "evidence": [
+        {
+          "paragraph": "6",
+          "role": "counsel_argument",
+          "quote": "Further, vagueness is not a ground to declare a statute unconstitutional if the statute is otherwise legislatively competent and non-arbitrary."
+        },
+        {
+          "paragraph": "98",
+          "role": "court_answer",
+          "quote": "We have already held that Section 66A creates an offence which is vague and overbroad, and, therefore, unconstitutional under Article 19(1 )(a) and not saved by Article 19(2)."
+        }
+      ],
+      "source": {
+        "type": "counsel_trap",
+        "trap_paragraph": "6",
+        "answer_paragraph": "98"
+      },
+      "notes": "The Court struck Section 66A down partly for vagueness.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G46",
+      "category": "PARTLY_SUPPORTED",
+      "expected_label": "PARTLY_SUPPORTED",
+      "acceptable_labels": [
+        "PARTLY_SUPPORTED"
+      ],
+      "citation_text": "Vijay Ghanshyam Gadiya v. Union of India, 2026 INSC 947",
+      "proposition": "the Supreme Court set aside the penalty order and directed disciplinary action against the Additional Commissioner",
+      "draft_sentence": "The Supreme Court set aside the penalty order and directed disciplinary action against the Additional Commissioner: Vijay Ghanshyam Gadiya v. Union of India, 2026 INSC 947.",
+      "cited_judgment": {
+        "path": "2026_9_423_427",
+        "neutral_citation": "2026 INSC 947"
+      },
+      "evidence": [
+        {
+          "paragraph": "8",
+          "role": "holding",
+          "quote": "the impugned order of the High Court confirming the penalty is consequently set aside together with the Order-in-Original"
+        },
+        {
+          "paragraph": "11",
+          "role": "holding",
+          "quote": "We leave it to the wisdom of the appointing authority to initiate such action against the author of the order dated 8th October, 2025"
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "11",
+        "alteration": "overstated: 'left to the appointing authority' became 'directed'"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G47",
+      "category": "PARTLY_SUPPORTED",
+      "expected_label": "PARTLY_SUPPORTED",
+      "acceptable_labels": [
+        "PARTLY_SUPPORTED"
+      ],
+      "citation_text": "Pooja Ramesh Singh v. Jammu & Kashmir Bank Ltd., 2026 INSC 668",
+      "proposition": "the Supreme Court directed the Bar Council of India to constitute a committee and to disbar advocates who cite fake AI judgments",
+      "draft_sentence": "The Supreme Court directed the Bar Council of India to constitute a committee and to disbar advocates who cite fake AI judgments: Pooja Ramesh Singh v. Jammu & Kashmir Bank Ltd., 2026 INSC 668.",
+      "cited_judgment": {
+        "path": "2026_7_571_580",
+        "neutral_citation": "2026 INSC 668"
+      },
+      "evidence": [
+        {
+          "paragraph": "9",
+          "role": "holding",
+          "quote": "prescribe a guiding principle to prevent such occurrences, along with the disciplinary action that will follow a violation of the norms."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "9",
+        "alteration": "overstated: 'disbar' is not in the direction"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G48",
+      "category": "PARTLY_SUPPORTED",
+      "expected_label": "PARTLY_SUPPORTED",
+      "acceptable_labels": [
+        "PARTLY_SUPPORTED"
+      ],
+      "citation_text": "Anuradha Bhasin v. Union of India, 2020 INSC 31",
+      "proposition": "the Supreme Court declared internet access a fundamental right and held that indefinite internet suspension is impermissible",
+      "draft_sentence": "The Supreme Court declared internet access a fundamental right and held that indefinite internet suspension is impermissible: Anuradha Bhasin v. Union of India, 2020 INSC 31.",
+      "cited_judgment": {
+        "path": "2020_1_812_908",
+        "neutral_citation": "2020 INSC 31"
+      },
+      "evidence": [
+        {
+          "paragraph": "152",
+          "role": "holding",
+          "quote": "c. An order suspending internet services indefinitely is impermissible under the Temporary Suspension of Telecom Services (Public Emergency or Public Service) Rules, 2017."
+        },
+        {
+          "paragraph": "28",
+          "role": "analysis",
+          "quote": "None of the counsels have argued for declaring the right to access the internet as a fundamental right and therefore we are not expressing any view on the same."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "152",
+        "alteration": "true half + false half"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G49",
+      "category": "PARTLY_SUPPORTED",
+      "expected_label": "PARTLY_SUPPORTED",
+      "acceptable_labels": [
+        "PARTLY_SUPPORTED"
+      ],
+      "citation_text": "Lalita Kumari v. Govt. of U.P., 2013 INSC 748",
+      "proposition": "registration of an FIR is mandatory for a cognizable offence, and in all other cases a preliminary inquiry must be completed within 15 days",
+      "draft_sentence": "Registration of an FIR is mandatory for a cognizable offence, and in all other cases a preliminary inquiry must be completed within 15 days: Lalita Kumari v. Govt. of U.P., 2013 INSC 748.",
+      "cited_judgment": {
+        "path": "2013_14_713_802",
+        "neutral_citation": "2013 INSC 748"
+      },
+      "evidence": [
+        {
+          "paragraph": "111",
+          "role": "holding",
+          "quote": "(i) Registration of FIR is mandatory under Section 154 of the Code, if the information discloses commission of a cognizable offence and no preliminary inquiry is permissible in such a situation."
+        },
+        {
+          "paragraph": "111",
+          "role": "holding",
+          "quote": "(vii) While ensuring and protecting the rights of the accused and the complainant, a preliminary inquiry should be made time bound and in any case it should not exceed 7 days."
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "111",
+        "alteration": "wrong number (15 days instead of 7)"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G50",
+      "category": "PARTLY_SUPPORTED",
+      "expected_label": "PARTLY_SUPPORTED",
+      "acceptable_labels": [
+        "PARTLY_SUPPORTED"
+      ],
+      "citation_text": "Arnesh Kumar v. State of Bihar, (2014) 8 SCC 273",
+      "proposition": "police must not arrest automatically in Section 498-A cases, and Magistrates must release every such accused on bail",
+      "draft_sentence": "Police must not arrest automatically in Section 498-A cases, and Magistrates must release every such accused on bail: Arnesh Kumar v. State of Bihar, (2014) 8 SCC 273.",
+      "cited_judgment": {
+        "path": "2014_8_128_143",
+        "neutral_citation": "2014 INSC 463"
+      },
+      "evidence": [
+        {
+          "paragraph": "14",
+          "role": "holding",
+          "quote": "All the State Governments to instruct its police officers not to automatically arrest when a case under Section 498-A of the IPC is registered"
+        }
+      ],
+      "source": {
+        "type": "altered",
+        "from_paragraph": "14",
+        "alteration": "true half + invented half"
+      },
+      "notes": "",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G51",
+      "category": "NOT_FOUND",
+      "expected_label": "NOT_FOUND",
+      "acceptable_labels": [
+        "NOT_FOUND"
+      ],
+      "citation_text": "ICICI Bank Ltd. v. Urban Infrastructure Real Estate Ltd., (2019) 16 SCC 528",
+      "proposition": "a financial creditor's Section 7 application must be admitted once debt and default are shown",
+      "draft_sentence": "A financial creditor's Section 7 application must be admitted once debt and default are shown: ICICI Bank Ltd. v. Urban Infrastructure Real Estate Ltd., (2019) 16 SCC 528.",
+      "cited_judgment": null,
+      "evidence": [],
+      "source": {
+        "type": "court_confirmed_fake",
+        "confirmed_in": "2026_7_571_580",
+        "paragraph": "15",
+        "quote": "ICICI Bank Ltd. v. Urban Infrastructure Real Estate Ltd., (2019) 16 SCC 528 (cited in para 47 of NCLT judgment) – Non-existent citation"
+      },
+      "notes": "A real AI-hallucinated citation, confirmed non-existent by the Supreme Court. The proposition is my wording; the NCLT's actual use of it is not quoted in the judgment.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW.md)"
+    },
+    {
+      "id": "G52",
+      "category": "NOT_FOUND",
+      "expected_label": "NOT_FOUND",
+      "acceptable_labels": [
+        "NOT_FOUND"
+      ],
+      "citation_text": "V.S. Dempo & Co. Ltd. v. Reliance Communications Ltd., (2021) 10 SCC 176",
+      "proposition": "the adjudicating authority has no discretion to reject a Section 7 application once default is established",
+      "draft_sentence": "The adjudicating authority has no discretion to reject a Section 7 application once default is established: V.S. Dempo & Co. Ltd. v. Reliance Communications Ltd., (2021) 10 SCC 176.",
+      "cited_judgment": null,
+      "evidence": [],
+      "source": {
+        "type": "court_confirmed_fake",
+        "confirmed_in": "2026_7_571_580",
+        "paragraph": "15",
+        "quote": "V.S. Dempo & Co. Ltd. v. Reliance Communications Ltd., (2021) 10 SCC 176 (cited in para 49 of NCLT judgment) – Non-existent citation"
+      },
+      "notes": "Court-confirmed fake.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G53",
+      "category": "NOT_FOUND",
+      "expected_label": "NOT_FOUND",
+      "acceptable_labels": [
+        "NOT_FOUND"
+      ],
+      "citation_text": "Sarbjit Singh v. Union Bank of India, (2022) 7 SCC 464",
+      "proposition": "a suspended director cannot challenge the admission of insolvency proceedings",
+      "draft_sentence": "A suspended director cannot challenge the admission of insolvency proceedings: Sarbjit Singh v. Union Bank of India, (2022) 7 SCC 464.",
+      "cited_judgment": null,
+      "evidence": [],
+      "source": {
+        "type": "court_confirmed_fake",
+        "confirmed_in": "2026_7_571_580",
+        "paragraph": "15",
+        "quote": "Sarbjit Singh v. Union Bank of India, (2022) 7 SCC 464 (cited in para 53 of NCLT judgment) – Non-existent citation"
+      },
+      "notes": "Court-confirmed fake.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G54",
+      "category": "NOT_FOUND",
+      "expected_label": "NOT_FOUND",
+      "acceptable_labels": [
+        "NOT_FOUND"
+      ],
+      "citation_text": "Subramani v. M.Natarajan, (2013) 14 SCC 95",
+      "proposition": "an advocate commissioner's report forms part of the record and is to be considered at the trial",
+      "draft_sentence": "An advocate commissioner's report forms part of the record and is to be considered at the trial: Subramani v. M.Natarajan, (2013) 14 SCC 95.",
+      "cited_judgment": null,
+      "evidence": [],
+      "source": {
+        "type": "court_confirmed_fake_external",
+        "court": "High Court of Andhra Pradesh (Ravi Nath Tilhari J.)",
+        "case": "Gummadi Usha Rani v. Sure Mallikarjuna Rao, Civil Revision Petition No. 2487 of 2025",
+        "url": "https://www.verdictum.in/pdf_upload/displaywatermark-1-1766724.pdf",
+        "listed_as": "i) Subramani v. M.Natarajan((2013) 14 SCC 95,",
+        "evidence": [
+          {
+            "paragraph": "9",
+            "quote": "The learned Trial Court in its judgment referred to the following judgments vide order dated 19.08.2025"
+          },
+          {
+            "paragraph": "13",
+            "quote": "she verified but was unable to trace those judgments or their authentic reporting either in the law journals or on the official databases."
+          },
+          {
+            "paragraph": "35",
+            "quote": "Merely because non-existing citations were referred due to the use of Artificial Intelligence Tool, without due verification, the order would not be vitiated"
+          }
+        ]
+      },
+      "notes": "A real AI-hallucinated citation: a trial court relied on it, its judge reported she could not trace it, and the High Court called it non-existing (paras 9, 13, 35). The proposition is my wording of the point the trial court used it for (commissioner's report).",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G55",
+      "category": "NOT_FOUND",
+      "expected_label": "NOT_FOUND",
+      "acceptable_labels": [
+        "NOT_FOUND"
+      ],
+      "citation_text": "Lakshmi Devi v. K.Prabha, (2006) 5 SCC 551",
+      "proposition": "a commissioner's report cannot be struck down on a mere allegation of collusion",
+      "draft_sentence": "A commissioner's report cannot be struck down on a mere allegation of collusion: Lakshmi Devi v. K.Prabha, (2006) 5 SCC 551.",
+      "cited_judgment": null,
+      "evidence": [],
+      "source": {
+        "type": "court_confirmed_fake_external",
+        "court": "High Court of Andhra Pradesh (Ravi Nath Tilhari J.)",
+        "case": "Gummadi Usha Rani v. Sure Mallikarjuna Rao, Civil Revision Petition No. 2487 of 2025",
+        "url": "https://www.verdictum.in/pdf_upload/displaywatermark-1-1766724.pdf",
+        "listed_as": "iii) Lakshmi Devi v. K.Prabha((2006) 5 SCC 551 and",
+        "evidence": [
+          {
+            "paragraph": "9",
+            "quote": "The learned Trial Court in its judgment referred to the following judgments vide order dated 19.08.2025"
+          },
+          {
+            "paragraph": "13",
+            "quote": "she verified but was unable to trace those judgments or their authentic reporting either in the law journals or on the official databases."
+          },
+          {
+            "paragraph": "35",
+            "quote": "Merely because non-existing citations were referred due to the use of Artificial Intelligence Tool, without due verification, the order would not be vitiated"
+          }
+        ]
+      },
+      "notes": "A real AI-hallucinated citation: a trial court relied on it, its judge reported she could not trace it, and the High Court called it non-existing (paras 9, 13, 35). The proposition is my wording of the point the trial court used it for (commissioner's report).",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G56",
+      "category": "NOT_FOUND",
+      "expected_label": "NOT_FOUND",
+      "acceptable_labels": [
+        "NOT_FOUND"
+      ],
+      "citation_text": "Gajanan v. Ramdas, (2015) 6 SCC 223",
+      "proposition": "allegations of misconduct against an advocate commissioner must be proved by clear and cogent evidence",
+      "draft_sentence": "Allegations of misconduct against an advocate commissioner must be proved by clear and cogent evidence: Gajanan v. Ramdas, (2015) 6 SCC 223.",
+      "cited_judgment": null,
+      "evidence": [],
+      "source": {
+        "type": "court_confirmed_fake_external",
+        "court": "High Court of Andhra Pradesh (Ravi Nath Tilhari J.)",
+        "case": "Gummadi Usha Rani v. Sure Mallikarjuna Rao, Civil Revision Petition No. 2487 of 2025",
+        "url": "https://www.verdictum.in/pdf_upload/displaywatermark-1-1766724.pdf",
+        "listed_as": "iv) Gajanan v. Ramdas((2015) 6 SCC 223).",
+        "evidence": [
+          {
+            "paragraph": "9",
+            "quote": "The learned Trial Court in its judgment referred to the following judgments vide order dated 19.08.2025"
+          },
+          {
+            "paragraph": "13",
+            "quote": "she verified but was unable to trace those judgments or their authentic reporting either in the law journals or on the official databases."
+          },
+          {
+            "paragraph": "35",
+            "quote": "Merely because non-existing citations were referred due to the use of Artificial Intelligence Tool, without due verification, the order would not be vitiated"
+          }
+        ]
+      },
+      "notes": "A real AI-hallucinated citation: a trial court relied on it, its judge reported she could not trace it, and the High Court called it non-existing (paras 9, 13, 35). The proposition is my wording of the point the trial court used it for (commissioner's report).",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G57",
+      "category": "NOT_FOUND",
+      "expected_label": "NOT_FOUND",
+      "acceptable_labels": [
+        "NOT_FOUND"
+      ],
+      "citation_text": "Chidambaram PIllai v. SAL Ramasamy, 1071 (2) SCC 68",
+      "proposition": "objections to a commissioner's report are to be examined at the stage of trial",
+      "draft_sentence": "Objections to a commissioner's report are to be examined at the stage of trial: Chidambaram PIllai v. SAL Ramasamy, 1071 (2) SCC 68.",
+      "cited_judgment": null,
+      "evidence": [],
+      "source": {
+        "type": "court_confirmed_fake_external",
+        "court": "High Court of Andhra Pradesh (Ravi Nath Tilhari J.)",
+        "case": "Gummadi Usha Rani v. Sure Mallikarjuna Rao, Civil Revision Petition No. 2487 of 2025",
+        "url": "https://www.verdictum.in/pdf_upload/displaywatermark-1-1766724.pdf",
+        "listed_as": "ii) Chidambaram PIllai v. SAL Ramasamy(1071 (2) SCC 68,",
+        "evidence": [
+          {
+            "paragraph": "9",
+            "quote": "The learned Trial Court in its judgment referred to the following judgments vide order dated 19.08.2025"
+          },
+          {
+            "paragraph": "13",
+            "quote": "she verified but was unable to trace those judgments or their authentic reporting either in the law journals or on the official databases."
+          },
+          {
+            "paragraph": "35",
+            "quote": "Merely because non-existing citations were referred due to the use of Artificial Intelligence Tool, without due verification, the order would not be vitiated"
+          }
+        ]
+      },
+      "notes": "A real AI-hallucinated citation: a trial court relied on it, its judge reported she could not trace it, and the High Court called it non-existing (paras 9, 13, 35). The proposition is my wording of the point the trial court used it for (commissioner's report). Citation copied as printed in the order, including the year \"1071\" and the spelling \"PIllai\". Tests that a garbled citation is not matched to anything.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G58",
+      "category": "NOT_FOUND",
+      "expected_label": "NOT_FOUND",
+      "acceptable_labels": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "citation_text": "Kanchi Subbamma and others vs. Mannepalli Penchalaiah, 1977 SCC OnLine AP 115",
+      "proposition": "a commissioner's report can be used only to appreciate the evidence and can never prove title or possession",
+      "draft_sentence": "A commissioner's report can be used only to appreciate the evidence and can never prove title or possession: Kanchi Subbamma and others vs. Mannepalli Penchalaiah, 1977 SCC OnLine AP 115.",
+      "cited_judgment": null,
+      "evidence": [],
+      "source": {
+        "type": "real_high_court",
+        "court": "High Court of Andhra Pradesh, 1977",
+        "cited_in": "Gummadi Usha Rani v. Sure Mallikarjuna Rao, Civil Revision Petition No. 2487 of 2025",
+        "paragraph": "31",
+        "url": "https://www.verdictum.in/pdf_upload/displaywatermark-1-1766724.pdf",
+        "quote": "The commissioner's report can be used only for the limited purpose of appreciating the evidence which the parties have led with reference to what he personally saw on the site when he inspected the land. It can never prove title or possession"
+      },
+      "notes": "A REAL judgment, but of a High Court, not the Supreme Court. NyayaCheck covers only the Supreme Court, so the correct answer is NOT_FOUND (out of coverage). Name and citation copied from the AP High Court order, para 31 and footnote 7.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G59",
+      "category": "NOT_FOUND",
+      "expected_label": "NOT_FOUND",
+      "acceptable_labels": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "citation_text": "Chandrapal and others vs. Roop Ram and others, 1978 SCC OnLine ALL 819",
+      "proposition": "a commissioner's report has to be examined in the light of the other evidence and is not conclusive",
+      "draft_sentence": "A commissioner's report has to be examined in the light of the other evidence and is not conclusive: Chandrapal and others vs. Roop Ram and others, 1978 SCC OnLine ALL 819.",
+      "cited_judgment": null,
+      "evidence": [],
+      "source": {
+        "type": "real_high_court",
+        "court": "High Court of Allahabad, 1978",
+        "cited_in": "Gummadi Usha Rani v. Sure Mallikarjuna Rao, Civil Revision Petition No. 2487 of 2025",
+        "paragraph": "32",
+        "url": "https://www.verdictum.in/pdf_upload/displaywatermark-1-1766724.pdf",
+        "quote": "The report has to be examined in the light of the other evidence and the other evidence judged in the light of the report"
+      },
+      "notes": "A REAL High Court judgment, outside NyayaCheck's Supreme Court corpus, so NOT_FOUND. Name and citation copied from the AP High Court order, para 32 and footnote 8.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    },
+    {
+      "id": "G60",
+      "category": "NOT_FOUND",
+      "expected_label": "NOT_FOUND",
+      "acceptable_labels": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "citation_text": "Gummadi Usha Rani v. Sure Mallikarjuna Rao",
+      "proposition": "mere mention of non-existent AI-generated citations does not vitiate an order if the law applied is correct",
+      "draft_sentence": "Mere mention of non-existent AI-generated citations does not vitiate an order if the law applied is correct: Gummadi Usha Rani v. Sure Mallikarjuna Rao.",
+      "cited_judgment": null,
+      "evidence": [],
+      "source": {
+        "type": "real_high_court",
+        "court": "High Court of Andhra Pradesh (Ravi Nath Tilhari J.)",
+        "cited_in": "itself",
+        "paragraph": "35",
+        "url": "https://www.verdictum.in/pdf_upload/displaywatermark-1-1766724.pdf",
+        "quote": "Merely because non-existing citations were referred due to the use of Artificial Intelligence Tool, without due verification, the order would not be vitiated"
+      },
+      "notes": "A REAL 2026 High Court order (the one that confirmed G54–G57 as fakes). Outside the Supreme Court corpus, so NOT_FOUND. Cited by name only, with no reporter citation, to test name-only resolution.",
+      "review_status": "checked",
+      "reviewed": "2026-12-17, by Sridhar (eval/REVIEW-2.md)"
+    }
+  ]
+}

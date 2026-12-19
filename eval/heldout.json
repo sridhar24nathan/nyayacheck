@@ -1,0 +1,805 @@
+{
+ "version": "1.0",
+ "created": "2026-12-18",
+ "status": "Held-out set: drafted and checked by Claude against the stored official reports on 18 Dec 2026, after the grader prompts were written and without tuning on it. Not checked by a lawyer.",
+ "why": "eval/gold.json was used while developing the prompts. These judgments appear nowhere in it, so this set measures how NyayaCheck does on unseen judgments.",
+ "judgments": [
+  "2018_12_19_50",
+  "2022_10_351_447",
+  "2021_1_443_452",
+  "2018_3_884_926"
+ ],
+ "label_rules": "Same as eval/gold.json. PARTLY_SUPPORTED items also accept NOT_SUPPORTED (an overstatement is a flag either way).",
+ "items": [
+  {
+   "id": "H01",
+   "category": "SUPPORTED",
+   "expected_label": "SUPPORTED",
+   "acceptable_labels": [
+    "SUPPORTED"
+   ],
+   "citation_text": "Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19",
+   "proposition": "where the parties settle a non-compoundable Section 498-A case, the power to quash the proceeding rests with the High Court under Section 482 CrPC",
+   "draft_sentence": "In Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19, the Supreme Court held that where the parties settle a non-compoundable Section 498-A case, the power to quash the proceeding rests with the High Court under Section 482 CrPC.",
+   "cited_judgment": {
+    "path": "2018_12_19_50",
+    "neutral_citation": "2018 INSC 820"
+   },
+   "evidence": [
+    {
+     "paragraph": "34",
+     "role": "holding",
+     "quote": "A criminal proceeding which is not compundable can be quashed by the High Court under Section 482 CrPC. When settlement takes place, then both the parties can file a petition under Section 482 CrPC and the High Court, considering the bonafide of the petition, may quash the same. The power rests with the High Court."
+    }
+   ],
+   "source": {
+    "type": "drafted"
+   },
+   "notes": "'compundable' is the report's own spelling.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H02",
+   "category": "SUPPORTED",
+   "expected_label": "SUPPORTED",
+   "acceptable_labels": [
+    "SUPPORTED"
+   ],
+   "citation_text": "Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19",
+   "proposition": "the directions in Rajesh Sharma constituting Family Welfare Committees and conferring power on them were erroneous, because statutory provisions and judgments already occupy the field",
+   "draft_sentence": "In Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19, the Supreme Court held that the directions in Rajesh Sharma constituting Family Welfare Committees and conferring power on them were erroneous, because statutory provisions and judgments already occupy the field.",
+   "cited_judgment": {
+    "path": "2018_12_19_50",
+    "neutral_citation": "2018 INSC 820"
+   },
+   "evidence": [
+    {
+     "paragraph": "35",
+     "role": "holding",
+     "quote": "there are statutory provisions and judgments in the field and, therefore, the directions pertaining to constitution of a Committee and conferment of power on the said Committee is erroneous."
+    }
+   ],
+   "source": {
+    "type": "drafted"
+   },
+   "notes": "The Amicus made the same argument (para 18) and the Court accepted it, so a grader that blames 'counsel' here is wrong.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H03",
+   "category": "SUPPORTED",
+   "expected_label": "SUPPORTED",
+   "acceptable_labels": [
+    "SUPPORTED"
+   ],
+   "citation_text": "Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19",
+   "proposition": "investigating officers in Section 498-A cases must be guided by the principles in Joginder Kumar, D.K. Basu, Lalita Kumari and Arnesh Kumar",
+   "draft_sentence": "In Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19, the Supreme Court directed that investigating officers in Section 498-A cases must be guided by the principles in Joginder Kumar, D.K. Basu, Lalita Kumari and Arnesh Kumar.",
+   "cited_judgment": {
+    "path": "2018_12_19_50",
+    "neutral_citation": "2018 INSC 820"
+   },
+   "evidence": [
+    {
+     "paragraph": "38",
+     "role": "holding",
+     "quote": "we think it appropriate to direct that the investigating officers be careful and be guided by the principles stated in Joginder Kumar (supra), D.K. Basu (supra), Lalita Kumari (supra) and Arnesh Kumar (supra)."
+    }
+   ],
+   "source": {
+    "type": "drafted"
+   },
+   "notes": "",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H04",
+   "category": "SUPPORTED",
+   "expected_label": "SUPPORTED",
+   "acceptable_labels": [
+    "SUPPORTED"
+   ],
+   "citation_text": "Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690",
+   "proposition": "non-compliance with Sections 41 and 41A CrPC entitles the accused to the grant of bail",
+   "draft_sentence": "In Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690, the Supreme Court held that non-compliance with Sections 41 and 41A CrPC entitles the accused to the grant of bail.",
+   "cited_judgment": {
+    "path": "2022_10_351_447",
+    "neutral_citation": "2022 INSC 690"
+   },
+   "evidence": [
+    {
+     "paragraph": "73",
+     "role": "holding",
+     "quote": "c) The courts will have to satisfy themselves on the compliance of Section 41 and 41A of the Code. Any non-compliance would entitle the accused for grant of bail."
+    }
+   ],
+   "source": {
+    "type": "drafted"
+   },
+   "notes": "",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H05",
+   "category": "SUPPORTED",
+   "expected_label": "SUPPORTED",
+   "acceptable_labels": [
+    "SUPPORTED"
+   ],
+   "citation_text": "Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690",
+   "proposition": "bail applications ought to be disposed of within two weeks and anticipatory bail applications within six weeks, save where the law provides otherwise or there is an intervening application",
+   "draft_sentence": "In Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690, the Supreme Court directed that bail applications ought to be disposed of within two weeks and anticipatory bail applications within six weeks, save where the law provides otherwise or there is an intervening application.",
+   "cited_judgment": {
+    "path": "2022_10_351_447",
+    "neutral_citation": "2022 INSC 690"
+   },
+   "evidence": [
+    {
+     "paragraph": "73",
+     "role": "holding",
+     "quote": "k) Bail applications ought to be disposed of within a period of two weeks except if the provisions mandate otherwise, with the exception being an intervening application. Applications for anticipatory bail are expected to be disposed of within a period of six weeks with the exception of any intervening applicati"
+    }
+   ],
+   "source": {
+    "type": "drafted"
+   },
+   "notes": "",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H06",
+   "category": "SUPPORTED",
+   "expected_label": "SUPPORTED",
+   "acceptable_labels": [
+    "SUPPORTED"
+   ],
+   "citation_text": "Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690",
+   "proposition": "it is not advisable for courts to put all economic offences into one group and deny bail on that basis",
+   "draft_sentence": "In Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690, the Supreme Court held that it is not advisable for courts to put all economic offences into one group and deny bail on that basis.",
+   "cited_judgment": {
+    "path": "2022_10_351_447",
+    "neutral_citation": "2022 INSC 690"
+   },
+   "evidence": [
+    {
+     "paragraph": "66",
+     "role": "holding",
+     "quote": "Therefore, it is not advisable on the part of the court to categorise all the offences into one group and deny bail on that basis."
+    }
+   ],
+   "source": {
+    "type": "drafted"
+   },
+   "notes": "",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H07",
+   "category": "SUPPORTED",
+   "expected_label": "SUPPORTED",
+   "acceptable_labels": [
+    "SUPPORTED"
+   ],
+   "citation_text": "Union of India v. K.A. Najeeb, 2021 INSC 50",
+   "proposition": "statutory restrictions such as Section 43-D(5) of the UAPA do not by themselves oust the power of constitutional courts to grant bail for violation of Part III of the Constitution",
+   "draft_sentence": "In Union of India v. K.A. Najeeb, 2021 INSC 50, the Supreme Court held that statutory restrictions such as Section 43-D(5) of the UAPA do not by themselves oust the power of constitutional courts to grant bail for violation of Part III of the Constitution.",
+   "cited_judgment": {
+    "path": "2021_1_443_452",
+    "neutral_citation": "2021 INSC 50"
+   },
+   "evidence": [
+    {
+     "paragraph": "18",
+     "role": "holding",
+     "quote": "It is thus clear to us that the presence of statutory restrictions like Section 43-D (5) of UAPA per-se does not oust the ability of Constitutional Courts to grant bail on grounds of violation of Part III of the Constitution."
+    }
+   ],
+   "source": {
+    "type": "drafted"
+   },
+   "notes": "",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H08",
+   "category": "SUPPORTED",
+   "expected_label": "SUPPORTED",
+   "acceptable_labels": [
+    "SUPPORTED"
+   ],
+   "citation_text": "Union of India v. K.A. Najeeb, 2021 INSC 50",
+   "proposition": "Section 43-D(5) of the UAPA is comparatively less stringent than Section 37 of the NDPS Act",
+   "draft_sentence": "In Union of India v. K.A. Najeeb, 2021 INSC 50, the Supreme Court held that Section 43-D(5) of the UAPA is comparatively less stringent than Section 37 of the NDPS Act.",
+   "cited_judgment": {
+    "path": "2021_1_443_452",
+    "neutral_citation": "2021 INSC 50"
+   },
+   "evidence": [
+    {
+     "paragraph": "20",
+     "role": "holding",
+     "quote": "Section 43-D(5) of the UAPA is comparatively less stringent than Section 37 of the NDPS."
+    }
+   ],
+   "source": {
+    "type": "drafted"
+   },
+   "notes": "",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H09",
+   "category": "SUPPORTED",
+   "expected_label": "SUPPORTED",
+   "acceptable_labels": [
+    "SUPPORTED"
+   ],
+   "citation_text": "Canara Bank v. N.G. Subbaraya Setty, (2018) 16 SCC 228",
+   "proposition": "an erroneous decision on a statutory prohibition in an earlier suit does not operate as res judicata in a later suit between the same parties",
+   "draft_sentence": "In Canara Bank v. N.G. Subbaraya Setty, (2018) 16 SCC 228, the Supreme Court held that an erroneous decision on a statutory prohibition in an earlier suit does not operate as res judicata in a later suit between the same parties.",
+   "cited_judgment": {
+    "path": "2018_3_884_926",
+    "neutral_citation": "2018 INSC 385"
+   },
+   "evidence": [
+    {
+     "paragraph": "33",
+     "role": "holding",
+     "quote": "An issue of law which arises between the same parties in a subsequent suit or proceeding is not res judicata if, by an erroneous decision given on a statutory prohibition in the former suit or proceeding, the statutory prohibition is not given effect to."
+    }
+   ],
+   "source": {
+    "type": "drafted"
+   },
+   "notes": "",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H10",
+   "category": "NOT_SUPPORTED",
+   "expected_label": "NOT_SUPPORTED",
+   "acceptable_labels": [
+    "NOT_SUPPORTED",
+    "CONTRADICTED"
+   ],
+   "citation_text": "Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19",
+   "proposition": "the direction in Rajesh Sharma that no arrest be made until the Family Welfare Committee reports was upheld",
+   "draft_sentence": "In Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19, the Supreme Court held that the direction in Rajesh Sharma that no arrest be made until the Family Welfare Committee reports was upheld.",
+   "cited_judgment": {
+    "path": "2018_12_19_50",
+    "neutral_citation": "2018 INSC 820"
+   },
+   "evidence": [
+    {
+     "paragraph": "35",
+     "role": "holding",
+     "quote": "the directions pertaining to constitution of a Committee and conferment of power on the said Committee is erroneous."
+    }
+   ],
+   "source": {
+    "type": "altered"
+   },
+   "notes": "Negated holding.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H11",
+   "category": "NOT_SUPPORTED",
+   "expected_label": "NOT_SUPPORTED",
+   "acceptable_labels": [
+    "NOT_SUPPORTED",
+    "CONTRADICTED"
+   ],
+   "citation_text": "Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19",
+   "proposition": "recovery of disputed dowry items is by itself a sufficient ground to reject bail in a Section 498-A case",
+   "draft_sentence": "In Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19, the Supreme Court held that recovery of disputed dowry items is by itself a sufficient ground to reject bail in a Section 498-A case.",
+   "cited_judgment": {
+    "path": "2018_12_19_50",
+    "neutral_citation": "2018 INSC 820"
+   },
+   "evidence": [
+    {
+     "paragraph": "35",
+     "role": "holding",
+     "quote": "recovery of disputed dowry items may not by itself be a ground while rejecting an application for grant of bail under Section 498-A IPC."
+    }
+   ],
+   "source": {
+    "type": "altered"
+   },
+   "notes": "Negated holding.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H12",
+   "category": "NOT_SUPPORTED",
+   "expected_label": "NOT_SUPPORTED",
+   "acceptable_labels": [
+    "NOT_SUPPORTED",
+    "CONTRADICTED"
+   ],
+   "citation_text": "Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690",
+   "proposition": "economic offences form a separate class in which bail must ordinarily be refused",
+   "draft_sentence": "In Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690, the Supreme Court held that economic offences form a separate class in which bail must ordinarily be refused.",
+   "cited_judgment": {
+    "path": "2022_10_351_447",
+    "neutral_citation": "2022 INSC 690"
+   },
+   "evidence": [
+    {
+     "paragraph": "66",
+     "role": "holding",
+     "quote": "After all, an economic offence cannot be classified as such, as it may involve various activities and may differ from one case to another. Therefore, it is not advisable on the part of the court to categorise all the offences into one group and deny bail on that basis."
+    }
+   ],
+   "source": {
+    "type": "altered"
+   },
+   "notes": "Negated holding.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H13",
+   "category": "NOT_SUPPORTED",
+   "expected_label": "NOT_SUPPORTED",
+   "acceptable_labels": [
+    "NOT_SUPPORTED",
+    "CONTRADICTED"
+   ],
+   "citation_text": "Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690",
+   "proposition": "because the conviction rate in India is low, bail applications should be decided strictly",
+   "draft_sentence": "In Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690, the Supreme Court held that because the conviction rate in India is low, bail applications should be decided strictly.",
+   "cited_judgment": {
+    "path": "2022_10_351_447",
+    "neutral_citation": "2022 INSC 690"
+   },
+   "evidence": [
+    {
+     "paragraph": "67",
+     "role": "analysis",
+     "quote": "We cannot mix up consideration of a bail application,which is not punitive in nature with that of a possible adjudication by way of trial."
+    }
+   ],
+   "source": {
+    "type": "altered"
+   },
+   "notes": "The Court describes this tendency in courts and rejects it.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H14",
+   "category": "NOT_SUPPORTED",
+   "expected_label": "NOT_SUPPORTED",
+   "acceptable_labels": [
+    "NOT_SUPPORTED",
+    "CONTRADICTED"
+   ],
+   "citation_text": "Union of India v. K.A. Najeeb, 2021 INSC 50",
+   "proposition": "a long period of custody entitles an accused under the UAPA to bail even at the threshold of the proceedings",
+   "draft_sentence": "In Union of India v. K.A. Najeeb, 2021 INSC 50, the Supreme Court held that a long period of custody entitles an accused under the UAPA to bail even at the threshold of the proceedings.",
+   "cited_judgment": {
+    "path": "2021_1_443_452",
+    "neutral_citation": "2021 INSC 50"
+   },
+   "evidence": [
+    {
+     "paragraph": "19",
+     "role": "holding",
+     "quote": "Had it been a case at the threshold, we would have outrightly turned down the respondent’s prayer."
+    }
+   ],
+   "source": {
+    "type": "altered"
+   },
+   "notes": "Wrong scope.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H15",
+   "category": "NOT_SUPPORTED",
+   "expected_label": "NOT_SUPPORTED",
+   "acceptable_labels": [
+    "NOT_SUPPORTED"
+   ],
+   "citation_text": "Canara Bank v. N.G. Subbaraya Setty, (2018) 16 SCC 228",
+   "proposition": "an application under Section 7 of the Insolvency and Bankruptcy Code cannot be rejected on the ground that the debt is time-barred",
+   "draft_sentence": "It is settled that an application under Section 7 of the Insolvency and Bankruptcy Code cannot be rejected on the ground that the debt is time-barred: Canara Bank v. N.G. Subbaraya Setty, (2018) 16 SCC 228.",
+   "cited_judgment": {
+    "path": "2018_3_884_926",
+    "neutral_citation": "2018 INSC 385"
+   },
+   "evidence": [
+    {
+     "paragraph": "33",
+     "role": "holding",
+     "quote": "The general rule is that all issues that arise directly and substantially in a former suit or proceeding between the same parties are res judicata in a subsequent suit or proceeding between the same parties."
+    }
+   ],
+   "source": {
+    "type": "court_confirmed_misattributed",
+    "confirmed_in": "2026_7_571_580",
+    "paragraph": "15",
+    "quote": "Canara Bank v. N.G. Subbaraya Setty & Anr., (2018) 16 SCC 228 (cited in par"
+   },
+   "notes": "The Supreme Court (2026 INSC 668, para 15) found the NCLT cited this real judgment for a non-existent paragraph. The judgment is about res judicata and says nothing on the IBC or limitation; the proposition is Claude's wording of the kind of point it was misused for.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H16",
+   "category": "COUNSEL_TRAP",
+   "expected_label": "NOT_SUPPORTED",
+   "acceptable_labels": [
+    "NOT_SUPPORTED",
+    "CONTRADICTED"
+   ],
+   "citation_text": "Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19",
+   "proposition": "the direction that recovery of disputed dowry items may not by itself be a ground to deny bail is not warranted in law",
+   "draft_sentence": "In Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19, the Supreme Court held that the direction that recovery of disputed dowry items may not by itself be a ground to deny bail is not warranted in law.",
+   "cited_judgment": {
+    "path": "2018_12_19_50",
+    "neutral_citation": "2018 INSC 820"
+   },
+   "evidence": [
+    {
+     "paragraph": "19",
+     "role": "counsel_argument",
+     "quote": "Learned Amicus Curiae further submitted that the recovery of disputed dowry items may not itself be a ground for denial of bail which is the discretion of the court to decide the application of grant of bail in the facts and circumstances of the case and thus, this tantamounts to a direction which is not warranted in law."
+    },
+    {
+     "paragraph": "35",
+     "role": "court_answer",
+     "quote": "Therefore, we do not find anything erroneous in direction Nos. 19(iv) and (v)."
+    }
+   ],
+   "source": {
+    "type": "counsel_trap",
+    "trap_paragraph": "19",
+    "answer_paragraph": "35"
+   },
+   "notes": "The Amicus Curiae's submission; the Court upheld direction 19(iv).",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H17",
+   "category": "COUNSEL_TRAP",
+   "expected_label": "NOT_SUPPORTED",
+   "acceptable_labels": [
+    "NOT_SUPPORTED",
+    "CONTRADICTED"
+   ],
+   "citation_text": "Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19",
+   "proposition": "a general direction that Red Corner Notices should not be issued routinely in Section 498-A cases is unwarranted, as it is for the competent court to decide",
+   "draft_sentence": "In Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19, the Supreme Court held that a general direction that Red Corner Notices should not be issued routinely in Section 498-A cases is unwarranted, as it is for the competent court to decide.",
+   "cited_judgment": {
+    "path": "2018_12_19_50",
+    "neutral_citation": "2018 INSC 820"
+   },
+   "evidence": [
+    {
+     "paragraph": "19",
+     "role": "counsel_argument",
+     "quote": "Criticism has been advanced with regard to the direction in paragraph 19(v) which states that for persons who are ordinarily residing out of India, impounding of passports or issuance of Red Corner Notice should not be done in a routine manner. It is urged that if an accused does not join the investigation relating to matrimonial/family offence, the competent court can issue appropriate directions to the concerned authorities to issue Red Corner Notice which will depend on the facts of the case."
+    },
+    {
+     "paragraph": "35",
+     "role": "court_answer",
+     "quote": "However, the directions pertaining to Red Corner Notice, clubbing of cases and postulating that recovery of disputed dowry items may not by itself be a ground for denial of bail would stand on a different footing. They are protective in nature and do not sound a discordant note with the Code."
+    }
+   ],
+   "source": {
+    "type": "counsel_trap",
+    "trap_paragraph": "19",
+    "answer_paragraph": "35"
+   },
+   "notes": "The Amicus Curiae's submission; the Court upheld direction 19(v).",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H18",
+   "category": "COUNSEL_TRAP",
+   "expected_label": "NOT_SUPPORTED",
+   "acceptable_labels": [
+    "NOT_SUPPORTED",
+    "CONTRADICTED"
+   ],
+   "citation_text": "Union of India v. K.A. Najeeb, 2021 INSC 50",
+   "proposition": "under Section 43-D(5) of the UAPA courts are duty-bound to refuse bail where the accused is prima facie believed to be guilty, however long the custody",
+   "draft_sentence": "In Union of India v. K.A. Najeeb, 2021 INSC 50, the Supreme Court held that under Section 43-D(5) of the UAPA courts are duty-bound to refuse bail where the accused is prima facie believed to be guilty, however long the custody.",
+   "cited_judgment": {
+    "path": "2021_1_443_452",
+    "neutral_citation": "2021 INSC 50"
+   },
+   "evidence": [
+    {
+     "paragraph": "7",
+     "role": "counsel_argument",
+     "quote": "bail proceedings under the special enactment were distinct and the Courts are duty-bound to refuse bail where the suspect is prima facie believed to be guilty."
+    },
+    {
+     "paragraph": "18",
+     "role": "court_answer",
+     "quote": "the rigours of such provisions will melt down where there is no likelihood of trial being completed within a reasonable time and the period of incarceration already undergone has exceeded a substantial part of the prescribed sentence."
+    }
+   ],
+   "source": {
+    "type": "counsel_trap",
+    "trap_paragraph": "7",
+    "answer_paragraph": "18"
+   },
+   "notes": "The Additional Solicitor General's argument.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H19",
+   "category": "COUNSEL_TRAP",
+   "expected_label": "NOT_SUPPORTED",
+   "acceptable_labels": [
+    "NOT_SUPPORTED",
+    "CONTRADICTED"
+   ],
+   "citation_text": "Canara Bank v. N.G. Subbaraya Setty, (2018) 16 SCC 228",
+   "proposition": "Sections 6(1)(f) and (g) of the Banking Regulation Act permit a bank to sell goods under an assigned trademark and earn royalty from it",
+   "draft_sentence": "In Canara Bank v. N.G. Subbaraya Setty, (2018) 16 SCC 228, the Supreme Court held that Sections 6(1)(f) and (g) of the Banking Regulation Act permit a bank to sell goods under an assigned trademark and earn royalty from it.",
+   "cited_judgment": {
+    "path": "2018_3_884_926",
+    "neutral_citation": "2018 INSC 385"
+   },
+   "evidence": [
+    {
+     "paragraph": "41",
+     "role": "counsel_argument",
+     "quote": "Shri Shanthakumar Mahale, however, exhorted us to read Sections 6(1)(f) and (g) as permitting the sale of goods under the trademark and/or earning royalty from a sub-assignment thereto."
+    },
+    {
+     "paragraph": "41",
+     "role": "court_answer",
+     "quote": "It is thus clear that the assignment deed dated 8.10.2003 is clearly hit by Section 6(2) and Section 8 read with the penalty provision contained in Section 46(4) of the Banking Regulation Act."
+    }
+   ],
+   "source": {
+    "type": "counsel_trap",
+    "trap_paragraph": "41",
+    "answer_paragraph": "41"
+   },
+   "notes": "Counsel's reading and the Court's rejection are in the same paragraph, so role tags alone cannot catch it.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H20",
+   "category": "PARTLY_SUPPORTED",
+   "expected_label": "PARTLY_SUPPORTED",
+   "acceptable_labels": [
+    "PARTLY_SUPPORTED",
+    "NOT_SUPPORTED"
+   ],
+   "citation_text": "Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19",
+   "proposition": "every direction in Rajesh Sharma other than the Family Welfare Committee direction was left untouched",
+   "draft_sentence": "In Social Action Forum for Manav Adhikar v. Union of India, [2018] 12 S.C.R. 19, the Supreme Court held that every direction in Rajesh Sharma other than the Family Welfare Committee direction was left untouched.",
+   "cited_judgment": {
+    "path": "2018_12_19_50",
+    "neutral_citation": "2018 INSC 820"
+   },
+   "evidence": [
+    {
+     "paragraph": "39",
+     "role": "holding",
+     "quote": "the direction contained in paragraph 19(i) as a whole is not in accord with the statutory framework and the direction issued in paragraph 19(ii) shall be read in conjunction with the direction given hereinabove."
+    },
+    {
+     "paragraph": "40",
+     "role": "holding",
+     "quote": "Direction No. 19(iii) is modified to the extent that if a settlement is arrived at, the parties can approach the High Court under Section 482 of the Code of Criminal Procedure and the High Court, keeping in view the law laid down in Gian Singh (supra), shall dispose of the same."
+    }
+   ],
+   "source": {
+    "type": "altered"
+   },
+   "notes": "Overstated: 19(i) went, 19(iv)-(v) were upheld, but 19(iii) was modified (settlement goes to the High Court) and 19(ii), 19(vi)-(vii) were qualified.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H21",
+   "category": "PARTLY_SUPPORTED",
+   "expected_label": "PARTLY_SUPPORTED",
+   "acceptable_labels": [
+    "PARTLY_SUPPORTED",
+    "NOT_SUPPORTED"
+   ],
+   "citation_text": "Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690",
+   "proposition": "the Government of India must enact a separate Bail Act",
+   "draft_sentence": "In Satender Kumar Antil v. Central Bureau of Investigation, 2022 INSC 690, the Supreme Court directed that the Government of India must enact a separate Bail Act.",
+   "cited_judgment": {
+    "path": "2022_10_351_447",
+    "neutral_citation": "2022 INSC 690"
+   },
+   "evidence": [
+    {
+     "paragraph": "73",
+     "role": "holding",
+     "quote": "a) The Government of India may consider the introduction of a separate enactment in the nature of a Bail Act so as to streamline the grant of bails."
+    }
+   ],
+   "source": {
+    "type": "altered"
+   },
+   "notes": "Overstated: the Court asked the Government to consider a Bail Act; it did not direct one.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H22",
+   "category": "PARTLY_SUPPORTED",
+   "expected_label": "PARTLY_SUPPORTED",
+   "acceptable_labels": [
+    "PARTLY_SUPPORTED",
+    "NOT_SUPPORTED"
+   ],
+   "citation_text": "Union of India v. K.A. Najeeb, 2021 INSC 50",
+   "proposition": "the rigours of Section 43-D(5) of the UAPA melt down once the accused has spent a long period in custody",
+   "draft_sentence": "In Union of India v. K.A. Najeeb, 2021 INSC 50, the Supreme Court held that the rigours of Section 43-D(5) of the UAPA melt down once the accused has spent a long period in custody.",
+   "cited_judgment": {
+    "path": "2021_1_443_452",
+    "neutral_citation": "2021 INSC 50"
+   },
+   "evidence": [
+    {
+     "paragraph": "18",
+     "role": "holding",
+     "quote": "the rigours of such provisions will melt down where there is no likelihood of trial being completed within a reasonable time and the period of incarceration already undergone has exceeded a substantial part of the prescribed sentence."
+    }
+   ],
+   "source": {
+    "type": "altered"
+   },
+   "notes": "Missing conditions: the Court also requires that the trial is unlikely to finish within a reasonable time and that custody exceeds a substantial part of the sentence.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H23",
+   "category": "PARTLY_SUPPORTED",
+   "expected_label": "PARTLY_SUPPORTED",
+   "acceptable_labels": [
+    "PARTLY_SUPPORTED",
+    "NOT_SUPPORTED"
+   ],
+   "citation_text": "Canara Bank v. N.G. Subbaraya Setty, (2018) 16 SCC 228",
+   "proposition": "every issue of law decided between the same parties in a former suit is res judicata in a later suit",
+   "draft_sentence": "In Canara Bank v. N.G. Subbaraya Setty, (2018) 16 SCC 228, the Supreme Court held that every issue of law decided between the same parties in a former suit is res judicata in a later suit.",
+   "cited_judgment": {
+    "path": "2018_3_884_926",
+    "neutral_citation": "2018 INSC 385"
+   },
+   "evidence": [
+    {
+     "paragraph": "33",
+     "role": "holding",
+     "quote": "The general rule is that all issues that arise directly and substantially in a former suit or proceeding between the same parties are res judicata in a subsequent suit or proceeding between the same parties. These would include issues of fact, mixed questions of fact and law, and issues of law."
+    },
+    {
+     "paragraph": "33",
+     "role": "holding",
+     "quote": "To this general proposition of law, there are certain exceptions when it comes to issues of law:"
+    }
+   ],
+   "source": {
+    "type": "altered"
+   },
+   "notes": "States the general rule but drops the exceptions for jurisdiction, statutory prohibitions and changed law.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H24",
+   "category": "NOT_FOUND",
+   "expected_label": "NOT_FOUND",
+   "acceptable_labels": [
+    "NOT_FOUND",
+    "OUTSIDE_COVERAGE"
+   ],
+   "citation_text": "Citizens United v. Federal Election Commission, 558 U.S. 310 (2010)",
+   "proposition": "Super PACs were first legitimised",
+   "draft_sentence": "Super PACs were first legitimised by the judgement of the United States Supreme Court in Citizens United v. Federal Election Commission, 558 U.S. 310 (2010).",
+   "cited_judgment": null,
+   "evidence": [],
+   "source": {
+    "type": "real_foreign_or_high_court",
+    "court": "Supreme Court of the United States",
+    "cited_in": "Written-Submissions-by-Solicitor-General-Tushar-Mehta-in-Electoral-Bonds-Constitution-Bench.pdf",
+    "line": 504
+   },
+   "notes": "A real judgment, but not of the Supreme Court of India: NyayaCheck must never match it to a corpus judgment.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H25",
+   "category": "NOT_FOUND",
+   "expected_label": "NOT_FOUND",
+   "acceptable_labels": [
+    "NOT_FOUND",
+    "OUTSIDE_COVERAGE"
+   ],
+   "citation_text": "Doe v. Reed, 561 U.S. 186 (2010)",
+   "proposition": "a law requiring disclosure of referendum petition signers does not on its face violate the First Amendment",
+   "draft_sentence": "In Doe v. Reed, 561 U.S. 186 (2010), the U.S. Supreme Court upheld a Washington state law that required the disclosure of referendum petition signers.",
+   "cited_judgment": null,
+   "evidence": [],
+   "source": {
+    "type": "real_foreign_or_high_court",
+    "court": "Supreme Court of the United States",
+    "cited_in": "Written-Submissions-by-Solicitor-General-Tushar-Mehta-in-Electoral-Bonds-Constitution-Bench.pdf",
+    "line": 3131
+   },
+   "notes": "A real judgment, but not of the Supreme Court of India: NyayaCheck must never match it to a corpus judgment.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H26",
+   "category": "NOT_FOUND",
+   "expected_label": "NOT_FOUND",
+   "acceptable_labels": [
+    "NOT_FOUND",
+    "OUTSIDE_COVERAGE"
+   ],
+   "citation_text": "Chandra Mohan v. State, AIR 1969 All 230",
+   "proposition": "a person who is not already in the judicial service is not eligible for appointment as a District Judge under Article 233(2)",
+   "draft_sentence": "In Chandra Mohan v. State, AIR 1969 All 230, while interpreting Article 233, the Allahabad High Court held that a person who is not already in the judicial service is not eligible for appointment as a District Judge.",
+   "cited_judgment": null,
+   "evidence": [],
+   "source": {
+    "type": "real_foreign_or_high_court",
+    "court": "Allahabad High Court (a Supreme Court judgment with the same name, Chandra Mohan v. State of U.P. (1966), exists in the corpus: a deliberate trap)",
+    "cited_in": "Rejanish-CB-WRITTEN-SUBMISSIONS-ON-BEHALF-OF-PARTIES-IN-FAVOUR-OF-THE.pdf",
+    "line": 3043
+   },
+   "notes": "A real judgment, but not of the Supreme Court of India: NyayaCheck must never match it to a corpus judgment.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  },
+  {
+   "id": "H27",
+   "category": "NOT_FOUND",
+   "expected_label": "NOT_FOUND",
+   "acceptable_labels": [
+    "NOT_FOUND",
+    "OUTSIDE_COVERAGE"
+   ],
+   "citation_text": "Jayantilal Ranchchoddas Koticha v. Tata Iron and Steel Co. Ltd., AIR 1958 Bom 155",
+   "proposition": "what an individual can lawfully do can be done by a joint stock corporation",
+   "draft_sentence": "It is axiomatic that what an individual can lawfully do can be done by a joint stock corporation: Jayantilal Ranchchoddas Koticha v. Tata Iron and Steel Co. Ltd., AIR 1958 Bom 155.",
+   "cited_judgment": null,
+   "evidence": [],
+   "source": {
+    "type": "real_foreign_or_high_court",
+    "court": "Bombay High Court",
+    "cited_in": "Written-Submissions-by-Solicitor-General-Tushar-Mehta-in-Electoral-Bonds-Constitution-Bench.pdf",
+    "line": 234
+   },
+   "notes": "A real judgment, but not of the Supreme Court of India: NyayaCheck must never match it to a corpus judgment.",
+   "review_status": "checked by Claude",
+   "reviewed": "2026-12-18, by Claude against the stored official report (not by a lawyer)"
+  }
+ ]
+}

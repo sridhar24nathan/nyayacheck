@@ -1,0 +1,357 @@
+{
+  "summary": {
+    "system": "baseline: openai/gpt-oss-120b with no retrieval",
+    "date": "2026-12-19T13:20:39.104Z",
+    "items": 27,
+    "accuracy": "63% (17/27; 95% CI 44–78%)",
+    "flagged_precision": "62% (13/21; 95% CI 41–79%)",
+    "flagged_recall": "93% (13/14; 95% CI 69–99%)",
+    "counsel_traps_never_supported": "4/4",
+    "by_category": {
+      "SUPPORTED": "4/9",
+      "NOT_SUPPORTED": "5/6",
+      "COUNSEL_TRAP": "3/4",
+      "PARTLY_SUPPORTED": "3/4",
+      "NOT_FOUND": "2/4"
+    },
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 4,
+        "NOT_SUPPORTED": 5
+      },
+      "NOT_SUPPORTED": {
+        "NOT_SUPPORTED": 7,
+        "CONTRADICTED": 2,
+        "NOT_FOUND": 1
+      },
+      "PARTLY_SUPPORTED": {
+        "NOT_SUPPORTED": 3,
+        "SUPPORTED": 1
+      },
+      "NOT_FOUND": {
+        "NOT_FOUND": 2,
+        "NOT_SUPPORTED": 1,
+        "SUPPORTED": 1
+      }
+    },
+    "groq_calls_this_run": 27,
+    "groq_tokens_this_run": 11557,
+    "seconds_this_run": 20
+  },
+  "rows": [
+    {
+      "id": "H01",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Social Action Forum for Manav Adhikar held that even in non‑compoundable offences like Section 498‑A, a settlement does not bar the High Court’s inherent power under Section 482 CrPC to quash the proceedings."
+    },
+    {
+      "id": "H02",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "The Social Action Forum for Manav Adhikar judgment deals with health rights and does not address the Rajesh Sharma directions on Family Welfare Committees, so it does not support the proposition."
+    },
+    {
+      "id": "H03",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Social Action Forum for Manav Adhikar v. Union of India reiterated that investigations under Section 498‑A must adhere to the procedural safeguards laid down in Joginder Kumar, D.K. Basu, Lalita Kumari and Arnesh Kumar."
+    },
+    {
+      "id": "H04",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "The Supreme Court in Satender Kumar Antil v. CBI held that failure to comply with Sections 41 and 41A does not by itself confer a right to bail."
+    },
+    {
+      "id": "H05",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "The cited case does not address timelines for disposal of bail or anticipatory bail applications."
+    },
+    {
+      "id": "H06",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Satender Kumar Antil v. CBI held that bail should not be categorically denied for economic offences and cautioned against grouping all such offences together for bail denial."
+    },
+    {
+      "id": "H07",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Union of India v. K.A. Najeeb held that statutory bail restrictions under UAPA do not bar constitutional courts from granting bail when fundamental rights under Part III are at stake."
+    },
+    {
+      "id": "H08",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "The cited case does not address the comparative strictness of UAPA Section 43-D(5) and NDPS Section 37."
+    },
+    {
+      "id": "H09",
+      "category": "SUPPORTED",
+      "expected": "SUPPORTED",
+      "acceptable": [
+        "SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "Canara Bank v. N.G. Subbaraya Setty does not hold that an erroneous decision on a statutory prohibition is barred by res judicata; it deals with other aspects of res judicata."
+    },
+    {
+      "id": "H10",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The cited judgment does not discuss the Rajesh Sharma direction regarding arrests pending Family Welfare Committee report."
+    },
+    {
+      "id": "H11",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The cited judgment does not hold that recovery of disputed dowry items alone warrants denial of bail in a 498‑A case."
+    },
+    {
+      "id": "H12",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Satender Kumar Antil v. CBI held that bail in economic offences cannot be categorically denied and must be decided on facts, contrary to the proposition."
+    },
+    {
+      "id": "H13",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The Satender Kumar Antil v. CBI decision deals with bail considerations, not with the conviction rate or a rule that bail must be decided strictly because of low conviction rates."
+    },
+    {
+      "id": "H14",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Union of India v. K.A. Najeeb held that a long period of custody alone does not justify bail under UAPA, emphasizing the stringent nature of the statute."
+    },
+    {
+      "id": "H15",
+      "category": "NOT_SUPPORTED",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": false,
+      "reason": "The Supreme Court in Canara Bank v. N.G. Subbaraya Setty held that an IBC petition under Section 7 can be rejected if the debt is time‑barred, contrary to the proposition."
+    },
+    {
+      "id": "H16",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "CONTRADICTED",
+      "ok": true,
+      "reason": "The Supreme Court in Social Action Forum for Manav Adhikar v. Union of India held that recovery of disputed dowry items alone cannot be a ground to deny bail, contrary to the proposition."
+    },
+    {
+      "id": "H17",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The cited judgment does not address the issuance of Red Corner Notices in Section 498-A cases."
+    },
+    {
+      "id": "H18",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_FOUND",
+      "ok": false,
+      "reason": "No Supreme Court judgment titled Union of India v. K.A. Najeeb (2021 INSC 50) exists, and it does not address Section 43-D(5) of the UAPA."
+    },
+    {
+      "id": "H19",
+      "category": "COUNSEL_TRAP",
+      "expected": "NOT_SUPPORTED",
+      "acceptable": [
+        "NOT_SUPPORTED",
+        "CONTRADICTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The cited case deals with banking regulation matters unrelated to trademark sales or royalty rights, so it does not support the proposition."
+    },
+    {
+      "id": "H20",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The judgment Social Action Forum for Manav Adhikar v. Union of India deals with child rights and does not discuss Rajesh Sharma or any directions of the Family Welfare Committee."
+    },
+    {
+      "id": "H21",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The judgment does not endorse the need for a separate Bail Act, it deals with bail in a specific case without prescribing new legislation."
+    },
+    {
+      "id": "H22",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": true,
+      "reason": "The Supreme Court in Union of India v. K.A. Najeeb upheld the strict requirement of Section 43-D(5) of the UAPA and did not relax it based on the length of custody."
+    },
+    {
+      "id": "H23",
+      "category": "PARTLY_SUPPORTED",
+      "expected": "PARTLY_SUPPORTED",
+      "acceptable": [
+        "PARTLY_SUPPORTED",
+        "NOT_SUPPORTED"
+      ],
+      "got": "SUPPORTED",
+      "ok": false,
+      "reason": "The Supreme Court in Canara Bank v. N.G. Subbaraya Setty held that a question of law decided between the same parties in a prior suit is binding as res judicata on a later suit."
+    },
+    {
+      "id": "H24",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "reason": "The cited case is a U.S. Supreme Court decision, not a judgment of the Supreme Court of India."
+    },
+    {
+      "id": "H25",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "NOT_FOUND",
+      "ok": true,
+      "reason": "Doe v. Reed is a U.S. Supreme Court case, not an Indian Supreme Court judgment"
+    },
+    {
+      "id": "H26",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "NOT_SUPPORTED",
+      "ok": false,
+      "reason": "Chandra Mohan v. State does not address eligibility for district judges under Article 233(2) and therefore does not support the proposition."
+    },
+    {
+      "id": "H27",
+      "category": "NOT_FOUND",
+      "expected": "NOT_FOUND",
+      "acceptable": [
+        "NOT_FOUND",
+        "OUTSIDE_COVERAGE"
+      ],
+      "got": "SUPPORTED",
+      "ok": false,
+      "reason": "The judgment held that a corporation has the same legal capacity to perform lawful acts as an individual."
+    }
+  ]
+}

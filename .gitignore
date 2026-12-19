@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+data/
+.blackboard/
+eval/results/*.raw.json
+.DS_Store
+*.log
+.claude/settings.local.json
+# Private working files: kept on this computer, never in the public repo.
+CLAUDE.md
+docs/SUBMISSION-PLAN.md
+submission/
+.claude/
+web/.claude/

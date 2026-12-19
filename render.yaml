@@ -1,0 +1,20 @@
+# Render blueprint for the NyayaCheck API (free plan). See docs/DEPLOY.md.
+# The corpus index is rebuilt from the public dataset at build time, so no data is uploaded.
+services:
+  - type: web
+    name: nyayacheck-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm ci && npm run corpus:metadata && npm run corpus:index
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: GROQ_API_KEY
+        sync: false          # paste in the Render dashboard; never commit it
+      - key: GRADER_SAMPLES
+        value: "3"           # R3 on, as in the final evaluation (3x the Groq calls; keep a spend limit)
+      - key: CORS_ORIGIN
+        sync: false          # the Vercel URL of the web app, e.g. https://nyayacheck.vercel.app

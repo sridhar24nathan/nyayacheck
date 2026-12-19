@@ -11,7 +11,7 @@ Two parts: the API on Render (free plan) and the web app on Vercel (free plan). 
 3. The build downloads the public dataset metadata (77 small parquet files) and builds `data/corpus.db`; tested locally, the index itself builds in under a second. Judgments are fetched from the public bucket the first time they are needed.
 4. Check `https://<your-service>.onrender.com/api/health` returns `{"ok":true,...}`.
 
-Free-plan notes: the service sleeps after about 15 minutes idle, so the first request after a pause takes up to a minute. Its disk is wiped on every restart, so fetched judgments and cached answers are rebuilt as needed. Only one check runs at a time (the Groq free tier allows 100 grader calls a day).
+Free-plan notes: the service sleeps after about 15 minutes idle, so the first request after a pause takes up to a minute. Its disk is wiped on every restart, so fetched judgments and cached answers are rebuilt as needed. Only one check runs at a time. With 3 grader samples, a 10-citation draft uses about 30 grader calls, so a Groq paid tier with a spend limit is recommended for a public demo.
 
 ## 2. Web app on Vercel
 

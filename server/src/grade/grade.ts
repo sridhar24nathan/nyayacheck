@@ -1,7 +1,8 @@
 // Stage 5: grade one citation against its candidate paragraphs, then apply the server rules.
 //   R1 the quote must appear in the chosen paragraph (whitespace, quote marks and dashes normalised)
 //   R2 counsel's argument, a dissent or obiter can never be SUPPORTED
-//   R3 several samples (GRADER_SAMPLES); if they disagree the answer is UNCLEAR
+//   R3 several samples (GRADER_SAMPLES); if they disagree the answer is UNCLEAR, except that a split
+//      only between NOT_SUPPORTED and CONTRADICTED (all agree the citation is wrong) gives NOT_SUPPORTED
 //   R4 a topic match alone is not support (instructed in the prompt)
 //   R5 NOT_FOUND citations are never graded (see pipeline.ts)
 //   R6 an answer with no paragraph and quote we can check is never shown with the model's own explanation
@@ -231,6 +232,13 @@ export async function grade(
   }
   const graded = answers.map(a => applyRules(a, paragraphs, tags))
   const labels = new Set(graded.map(g => g.label))
+  // Every check says the judgment does not back the claim; they differ only on how strongly.
+  // Report the milder label, using a check that points to a verified paragraph if there is one.
+  if (labels.size > 1 && [...labels].every(l => l === 'NOT_SUPPORTED' || l === 'CONTRADICTED')) {
+    const best = graded.find(g => g.label === 'NOT_SUPPORTED' && g.paragraph != null) ?? graded.find(g => g.paragraph != null) ?? graded[0]
+    return { ...best, label: 'NOT_SUPPORTED', confidence: Math.min(...graded.map(g => g.confidence)), samples: answers,
+      rules: [...best.rules, `R3: all ${answers.length} checks found the citation does not support the claim (${graded.map(g => g.label).join(', ')}); shown as Not supported.`] }
+  }
   if (labels.size > 1) {
     return { ...graded[0], label: 'UNCLEAR', samples: answers,
       rules: [...graded[0].rules, `R3: the ${answers.length} checks disagreed (${graded.map(g => g.label).join(', ')}).`] }

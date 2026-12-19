@@ -1,7 +1,7 @@
 {
   "summary": {
     "system": "NyayaCheck (grader openai/gpt-oss-120b, reader openai/gpt-oss-20b, 3 samples)",
-    "date": "2026-12-19T13:16:25.450Z",
+    "date": "2026-12-19T13:59:10.007Z",
     "items": 60,
     "accuracy": "93% (56/60; 95% CI 84–97%)",
     "flagged_precision": "100% (32/32; 95% CI 89–100%)",
@@ -40,10 +40,10 @@
     "quotes_repaired": 15,
     "shown_quotes_verified": "100% by construction (R1: unverifiable quotes are never shown)",
     "r2_downgrades": 0,
-    "groq_calls_this_run": 90,
-    "groq_tokens_this_run": 317094,
-    "seconds_this_run": 112,
-    "seconds_per_document_of_10_citations": 19
+    "groq_calls_this_run": 4,
+    "groq_tokens_this_run": 12724,
+    "seconds_this_run": 12,
+    "seconds_per_document_of_10_citations": 2
   },
   "rows": [
     {
@@ -360,7 +360,7 @@
       "quoteRepaired": false,
       "rules": [],
       "paragraph": "20",
-      "reason": "The Court states that the amendment confers the status of coparcener on a daughter in the same manner as a son."
+      "reason": "The Court states that the amendment confers on the daughter the status of coparcener in her own right in the same manner as a son."
     },
     {
       "id": "G20",

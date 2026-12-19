@@ -56,7 +56,7 @@ draft ──► 1 Extract ──► 2 Resolve ──► 3 Read ──► 4 Retri
 5. **Grade.** One strict-JSON call returns a label, a paragraph, an exact quote and a reason. The code then applies its rules:
    - **R1** the quote must really be in that paragraph, or the answer is UNCLEAR;
    - **R2** counsel's argument or a dissent can never be SUPPORTED;
-   - **R3** with several samples, any disagreement gives UNCLEAR and shows every answer;
+   - **R3** with several samples, any disagreement gives UNCLEAR and shows every answer. One exception: if every check says the citation is wrong and they differ only between NOT_SUPPORTED and CONTRADICTED, the result is NOT_SUPPORTED;
    - **R4** a topic match is never support;
    - **R5** NOT_FOUND is never graded;
    - **R6** an answer with nothing checkable never shows the model's own explanation.

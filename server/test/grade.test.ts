@@ -76,10 +76,21 @@ test('R3: disagreeing samples give UNCLEAR and keep every answer', async () => {
   let n = 0
   const g = await run(new FakeLlm(() => answer(n++ === 1
     ? { label: 'CONTRADICTED', exact_quote: 'we doubt whether such a presumption can be drawn' }
-    : { label: 'NOT_SUPPORTED', best_paragraph: null })), 3)
+    : { label: 'SUPPORTED', exact_quote: 'we doubt whether such a presumption can be drawn' })), 3)
   assert.equal(g.label, 'UNCLEAR')
   assert.equal(g.samples.length, 3)
   assert.match(g.rules.at(-1)!, /^R3/)
+})
+
+test('R3: samples split only between NOT_SUPPORTED and CONTRADICTED give NOT_SUPPORTED with a checked paragraph', async () => {
+  let n = 0
+  const g = await run(new FakeLlm(() => answer(n++ === 0
+    ? { label: 'NOT_SUPPORTED', best_paragraph: null }
+    : { label: 'CONTRADICTED', exact_quote: 'we doubt whether such a presumption can be drawn' })), 3)
+  assert.equal(g.label, 'NOT_SUPPORTED')
+  assert.notEqual(g.paragraph, null)
+  assert.equal(g.samples.length, 3)
+  assert.match(g.rules.at(-1)!, /^R3: all 3 checks/)
 })
 
 test('cache: a repeat run does not call the model again', async () => {

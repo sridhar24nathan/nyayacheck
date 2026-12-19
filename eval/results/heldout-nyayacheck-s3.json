@@ -1,7 +1,7 @@
 {
   "summary": {
     "system": "NyayaCheck (grader openai/gpt-oss-120b, reader openai/gpt-oss-20b, 3 samples)",
-    "date": "2026-12-19T13:20:07.966Z",
+    "date": "2026-12-19T13:59:10.560Z",
     "items": 27,
     "accuracy": "81% (22/27; 95% CI 63–92%)",
     "flagged_precision": "100% (12/12; 95% CI 76–100%)",
@@ -36,10 +36,10 @@
     "quotes_repaired": 2,
     "shown_quotes_verified": "100% by construction (R1: unverifiable quotes are never shown)",
     "r2_downgrades": 0,
-    "groq_calls_this_run": 91,
-    "groq_tokens_this_run": 301028,
-    "seconds_this_run": 99,
-    "seconds_per_document_of_10_citations": 33
+    "groq_calls_this_run": 0,
+    "groq_tokens_this_run": 0,
+    "seconds_this_run": 0,
+    "seconds_per_document_of_10_citations": 0
   },
   "rows": [
     {
